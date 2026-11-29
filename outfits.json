@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261129_b79182",
+    "theme_title": "Chocolate & Cream Teddy Athleisure Edit",
+    "season_label": "Autumn/Winter Cozy Luxury Capsule",
+    "published_at": "2026-11-29T13:01:13.951209+00:00",
+    "page_href": "batch_20261129_b79182.html",
+    "hero_image": "assets/batch_20261129_b79182/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 7.69,
+    "price_max": 45.43,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses"
+    ],
+    "colorways": [
+      "Chocolate Brown",
+      "Cream",
+      "Taupe / Brown / Cream",
+      "Taupe Brown",
+      "Brown / Gold"
+    ],
+    "item_titles": [
+      "CMTOP Womens Teddy Hoodies Fleece Coats Winter Warm Sherpa Jacket Full Zip Up Hooded Cardigan Fuzzy Sweatshirt Long Sleeves Plush Fluffy Oversized Hoodie Outwear with Pockets, Drawstring",
+      "Aokosor Sweatshirts for Women Oversized Jumpers Ladies Tops Crewneck Long Sleeve Tops Side Split",
+      "VALANDY Creamlush High Waisted Leggings for Women",
+      "adidas Women's VL COURT BOLD SHOES",
+      "Lloyd Baker London – LYNA Flap-Over Crossbody Bag: Women's Modern Design in 100% Genuine Full Grain Leather",
+      "Long Keeper Trendy Oversized Pilot Sunglasses for Women Men Retro Aviation Gold Sunglasses Tinted Metal Sun Glasses Big Frame Vintage Shades UV400 Protection"
+    ]
+  },
+  {
     "batch_id": "batch_20261129_4b5dfd",
     "theme_title": "Burgundy Monochrome Festive Edit",
     "season_label": "Winter Party & Holiday Capsule",
