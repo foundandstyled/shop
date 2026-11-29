@@ -1,5 +1,37 @@
 [
   {
+    "batch_id": "batch_20261129_4b5dfd",
+    "theme_title": "Burgundy Monochrome Festive Edit",
+    "season_label": "Winter Party & Holiday Capsule",
+    "published_at": "2026-11-29T08:00:51.352385+00:00",
+    "page_href": "batch_20261129_4b5dfd.html",
+    "hero_image": "assets/batch_20261129_4b5dfd/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 11.89,
+    "price_max": 72.73,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Burgundy",
+      "Deep Wine Burgundy",
+      "Gold"
+    ],
+    "item_titles": [
+      "Paulo Due Women’s Oversized Satin Blazer, Double Breasted Evening Jacket",
+      "GeGekoko Women's Turtleneck Sweaters Long Sleeve Soft Jumper",
+      "LEACOOLKEY Sequin Skirt for Women Sparkly Stretchy Mini Glitter Shiny Skirt for Party Concert Club Night Outfits & Festival",
+      "Modatope Women's Knee High BootsKnee High Boot",
+      "Nicole Brown Small Makeup Bag for Women 19x10x10cm – Compact Cosmetic Organiser with Compartments, Brush Holders, Zipped Pocket & Carry Handle – Travel Toiletry Case – Burgundy",
+      "Hoop Earrings Women Gold Silver Twist Chunky U-Shape Geometric Huggie Hoop"
+    ]
+  },
+  {
     "batch_id": "batch_20261128_bba55f",
     "theme_title": "Espresso Trench & Oxblood Leather Edit",
     "season_label": "Autumn/Winter Quiet Luxury Capsule",
