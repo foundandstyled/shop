@@ -1,5 +1,40 @@
 [
   {
+    "batch_id": "batch_20261130_05e39e",
+    "theme_title": "Neutral Tailored Capsule",
+    "season_label": "Autumn/Winter Edit",
+    "published_at": "2026-11-30T08:01:50.162220+00:00",
+    "page_href": "batch_20261130_05e39e.html",
+    "hero_image": "assets/batch_20261130_05e39e/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 3.99,
+    "price_max": 37.58,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Taupe",
+      "Oatmeal",
+      "Chocolate",
+      "Espresso",
+      "Camel",
+      "Gold"
+    ],
+    "item_titles": [
+      "Womens Long Belted Coat Ladies Double Breasted Wool Look Trench Style Overcoat with Pockets 100% Polyester Autumn Winter UK 8-22",
+      "Famulily Turtleneck Rib Knitted Jumpers for Women UK, Ladies Long Sleeve Slim Fitted Fall Winter Warm Sweaters",
+      "Women Wide Leg Trousers High Waisted Tailored Business Pants",
+      "Women's Pointed Ankle Boots with 5.5 cm Heel and Pleats",
+      "unisoul Tote Bag for Women, Multi Pockets Hobo Slouch Shoulder Bag",
+      "Chunky Gold Teardrop Hoop Earrings for Women, 14K Gold Plated Hypoallergenic Waterdrop Hollow Open Hoops Earrings Lightweight Thick Tear Drop Dangle Statement Earrings Fashion Jewellery for Women"
+    ]
+  },
+  {
     "batch_id": "batch_20261129_2f5ed5",
     "theme_title": "Festive Vintage Graphic Tee & Sequin Edit",
     "season_label": "Winter Holiday Lookbook",
