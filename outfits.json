@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261201_0837ca",
+    "theme_title": "Espresso Puffer & Oatmeal Knit Edit",
+    "season_label": "Autumn/Winter Cozy Luxury Capsule",
+    "published_at": "2026-12-01T08:00:45.954900+00:00",
+    "page_href": "batch_20261201_0837ca.html",
+    "hero_image": "assets/batch_20261201_0837ca/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 9.99,
+    "price_max": 38.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Chocolate Brown",
+      "Oatmeal Beige",
+      "Espresso Brown",
+      "Dark Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "Women's girls Oversized Puffer Jacket, Hooded Winter Coat, Cropped Length with Pockets, Sizes 8-24, Black",
+      "IECCP Women's Jumper V Neck Long Sleeve Collared Soft Knit Pullover Sweater",
+      "SINOPHANT High Waisted Leggings for Women Workout Gym Yoga",
+      "Intini Mens Suede Clogs Leather Mules Cork Footed Size, Dark-Brown, UK10",
+      "unisoul Suede Tote Bag for Women, Adjustable Strap Hobo Crossbody Bag",
+      "Hoop Earrings Women Gold Silver Twist Chunky U-Shape Geometric Huggie Hoop"
+    ]
+  },
+  {
     "batch_id": "batch_20261130_aba143",
     "theme_title": "Festive Ivory & Sequin Glamour",
     "season_label": "Winter Party & Holiday Capsule",
