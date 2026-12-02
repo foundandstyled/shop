@@ -1,5 +1,40 @@
 [
   {
+    "batch_id": "batch_20261202_ba3ae3",
+    "theme_title": "Neutral Tailored Capsule",
+    "season_label": "Autumn/Winter Edit",
+    "published_at": "2026-12-02T18:30:05.228330+00:00",
+    "page_href": "batch_20261202_ba3ae3.html",
+    "hero_image": "assets/batch_20261202_ba3ae3/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 9.99,
+    "price_max": 66.85,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Taupe",
+      "Oatmeal",
+      "Chocolate",
+      "Espresso",
+      "Camel",
+      "Gold"
+    ],
+    "item_titles": [
+      "IDEALSANXUN Women's Double-Breasted Wool Trench Coat",
+      "Women's Mock Neck Ribbed Knit Jumper",
+      "REORIA Women's High-Waist Wide Leg Tailored Trousers",
+      "Perphy Women's Pointed Toe Stiletto Ankle Boots",
+      "unisoul Women's Slouchy Vegan Leather Tote Shoulder Bag",
+      "Adramata 14K Gold Plated Chunky Teardrop Earrings"
+    ]
+  },
+  {
     "batch_id": "batch_20261202_7d054a",
     "theme_title": "Neutral Tailored Capsule",
     "season_label": "Autumn/Winter Edit",
