@@ -1,5 +1,35 @@
 [
   {
+    "batch_id": "batch_20261202_ba5576",
+    "theme_title": "All-Black Evening & Zebra Accent Edit",
+    "season_label": "Autumn/Winter Evening Capsule",
+    "published_at": "2026-12-02T08:01:24.588955+00:00",
+    "page_href": "batch_20261202_ba5576.html",
+    "hero_image": "assets/batch_20261202_ba5576/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 6.99,
+    "price_max": 39.99,
+    "categories": [
+      "Outerwear",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Black",
+      "Zebra / Black & Off-White",
+      "Gold"
+    ],
+    "item_titles": [
+      "Amazon Essentials Women's Lightweight Quilted Jacket",
+      "Women Satin Lace Shorts High Waist Silky Sleep Shorts Soft Breathable Elastic Lace Trim Casual Lounge Shorts for Ladies Daily Outdoor Wear",
+      "Women's Stiletto Heel Court Shoes Ladies Slingback Closed Pointed Toe Elegant Evening Heeled Sandals 3-8",
+      "MIRLA Shoulder Bag for Women, Faux Leather Baguette Handbag",
+      "14K Gold Plated Teardrop Hoop Earrings for Women, Silver Chunky Drop Earrings, Hypoallergenic Lightweight Dangle Earrings, Elegant Jewellery Gifts for Her"
+    ]
+  },
+  {
     "batch_id": "batch_20261201_3c5b37",
     "theme_title": "Crimson Half-Zip & Dark Denim Edit",
     "season_label": "Autumn/Winter Casual Wardrobe Capsule",
