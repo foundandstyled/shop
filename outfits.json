@@ -1,5 +1,40 @@
 [
   {
+    "batch_id": "batch_20261203_a783f2",
+    "theme_title": "Cosy Espresso & Cream Fleece Edit",
+    "season_label": "Autumn/Winter Casual Luxury Capsule",
+    "published_at": "2026-12-03T13:00:56.022662+00:00",
+    "page_href": "batch_20261203_a783f2.html",
+    "hero_image": "assets/batch_20261203_a783f2/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 9.99,
+    "price_max": 58.95,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses"
+    ],
+    "colorways": [
+      "Taupe / Chocolate Brown",
+      "Cream",
+      "Chocolate Brown",
+      "Beige / Off-White",
+      "Taupe Brown",
+      "Brown / Gold"
+    ],
+    "item_titles": [
+      "IWOLLENCE Womens Teddy Fleece Sweatshirts",
+      "Amazon Essentials Women's Fisherman Cable Crewneck Jumper",
+      "Rapbin Sweatpants Womens Wide Leg Joggers Casual Pants Tracksuit Bottoms",
+      "Women’s Faux Suede Platform Slippers Fur Collar Laced Mules, 3–8",
+      "Catwalk Collection Handbags Genuine Leather Crossbody Bag - Anja",
+      "Long Keeper Trendy Oversized Pilot Sunglasses for Women Men Retro Aviation Gold Sunglasses Tinted Metal Sun Glasses Big Frame Vintage Shades UV400 Protection"
+    ]
+  },
+  {
     "batch_id": "batch_20261203_123127",
     "theme_title": "Espresso Leather & Fur Accent Edit",
     "season_label": "Autumn/Winter Luxe Capsule",
