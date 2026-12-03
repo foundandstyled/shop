@@ -1,5 +1,41 @@
 [
   {
+    "batch_id": "batch_20261203_123127",
+    "theme_title": "Espresso Leather & Fur Accent Edit",
+    "season_label": "Autumn/Winter Luxe Capsule",
+    "published_at": "2026-12-03T08:01:19.956982+00:00",
+    "page_href": "batch_20261203_123127.html",
+    "hero_image": "assets/batch_20261203_123127/slide_1_hero.png",
+    "item_count": 7,
+    "price_min": 5.99,
+    "price_max": 49.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Belt",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Chocolate Brown",
+      "Off-White",
+      "Light Blue",
+      "Dark Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "YYNUDA Leather Jacket Women PU Biker Moto Jacket Zip Up Classic Short Bomber Jacket Standing Collar Motorcycle Coat",
+      "TrendiMax Women's Mock Neck Tank Tops Slim Fit Ribbed Knit Sleeveless Tops Casual Cami Vest Shirts",
+      "Dokotoo Women's Wide Leg Jeans High Waisted Stretchy Front Seam Denim Pants",
+      "Konhill Suede Chelsea Boots for Women, Kitten Heel Ankle Boots",
+      "Woodland Leathers Womens Hobo Shoulder Tote Bag Faux Leather Bag",
+      "VONMELLI Women Skinny Leather Belt Thin Waist Belt for Women Jeans Dress Fashion Ladies Belt with Gold Buckle",
+      "Earrings for Women,Chunky Gold Earrings,Chunky Trendy Knot Stud,Compact and Exquisite,Retro Eye-Catching Geometric Dangle Metal French-Style Stud Earrings,Stylish Jewelry Perfect for Gift-giving"
+    ]
+  },
+  {
     "batch_id": "batch_20261202_ba3ae3",
     "theme_title": "Neutral Tailored Capsule",
     "season_label": "Autumn/Winter Edit",
