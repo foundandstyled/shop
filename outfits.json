@@ -1,5 +1,40 @@
 [
   {
+    "batch_id": "batch_20261204_b6cb39",
+    "theme_title": "Chocolate & Taupe Sport-Luxe Edit",
+    "season_label": "Autumn/Winter Athleisure Capsule",
+    "published_at": "2026-12-04T18:30:47.439365+00:00",
+    "page_href": "batch_20261204_b6cb39.html",
+    "hero_image": "assets/batch_20261204_b6cb39/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 5.49,
+    "price_max": 43.19,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Chocolate Brown",
+      "Taupe Brown",
+      "Dark Espresso Brown",
+      "Bronze / Brown",
+      "Dark Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "CheChury Half Zip Fleece Sweatshirt for Womens Long Sleeve Quarter Zip Oversized Teddy Fuzzy Warm Pullover Ladies Jacket with Pockets",
+      "Aottori Thermal Tops Womens Long Sleeve T Shirts Turtleneck Base Layer",
+      "SINOPHANT High Waisted Leggings for Women Workout Gym Yoga",
+      "HOBIBEAR Barefoot Minimalist Shoes Womens Mens | Zero Drop | Wide Width Waterproof Trail Running Sneaker",
+      "Brown Suede Hobo Tote Bag, Large Slouchy Shoulder Handbag for Women Daily",
+      "Mikovivi Chunky Drop Dangle Hoop Earrings for Women Jewelry"
+    ]
+  },
+  {
     "batch_id": "batch_20261204_e013aa",
     "theme_title": "Chocolate & Heather Grey Knit Edit",
     "season_label": "Autumn/Winter Cozy Loungewear Capsule",
