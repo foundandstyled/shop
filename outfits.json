@@ -1,5 +1,36 @@
 [
   {
+    "batch_id": "batch_20261204_e013aa",
+    "theme_title": "Chocolate & Heather Grey Knit Edit",
+    "season_label": "Autumn/Winter Cozy Loungewear Capsule",
+    "published_at": "2026-12-04T13:01:30.992916+00:00",
+    "page_href": "batch_20261204_e013aa.html",
+    "hero_image": "assets/batch_20261204_e013aa/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 9.49,
+    "price_max": 23.99,
+    "categories": [
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Dark Brown & Heather Grey",
+      "Chocolate Brown",
+      "Dark Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "Gemulate Hoodies for Women Ladies Plaid Patchwork Slit Sweatshirt Long Sleeve Tops Drawstring Jumpers Casual Work Spring Fall Winter Tunic Clothes S-2XL",
+      "SINOPHANT High Waisted Leggings for Women Workout Gym Yoga",
+      "Shoes By Emma Womens Platform Chunky Sole Faux Suede Fleece and Faux Fur Lined Braided Trim Mule Slipper Boots",
+      "AFKOMST Women’s Small Crossbody Bag, Drawstring Bucket Shoulder Bag with Adjustable Strap, Lightweight Everyday Handbag for Travel & Daily Use",
+      "14K Gold Plated Chunky Hoop Earrings for Women - Hypoallergenic Hollow Lightweight Teardrop Huggie Earrings, Elegant Jewellery Gift for Her"
+    ]
+  },
+  {
     "batch_id": "batch_20261204_4c6837",
     "theme_title": "Leopard & Espresso Cosy Athleisure Edit",
     "season_label": "Autumn/Winter Casual Edit",
