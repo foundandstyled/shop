@@ -1,5 +1,45 @@
 [
   {
+    "batch_id": "batch_20261205_1d3ead",
+    "theme_title": "Classic Trench & Navy Knit Blueprint",
+    "season_label": "Autumn/Winter Quiet Luxury Capsule",
+    "published_at": "2026-12-05T18:31:07.335470+00:00",
+    "page_href": "batch_20261205_1d3ead.html",
+    "hero_image": "assets/batch_20261205_1d3ead/slide_1_hero.png",
+    "item_count": 8,
+    "price_min": 8.99,
+    "price_max": 54.97,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses",
+      "Belt",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Beige",
+      "Navy Blue",
+      "Mid-Wash Blue",
+      "Dark Brown",
+      "Espresso Brown",
+      "Tortoiseshell",
+      "Gold"
+    ],
+    "item_titles": [
+      "Wantdo Womens Double-Breasted Waterproof Trench Coat Belted",
+      "Amazon Essentials Women's Regular-Fit Lightweight Long-Sleeve V-Neck Jumper",
+      "Straight Leg Jeans for Women, High Waisted Stretchy Jeans Trendy Wide Leg Boyfriend Mom Cute Ladies Denim Pants",
+      "Cushion Walk Women's Faux Suede Leather Penny Loafer Comfortable Smart/Casual Flat Slip-on Boat Shoe in Sizes 3-8",
+      "Ladies Tote Bags Simple PU Leather Handbags Work School Shopping Bags for Women with Zip and Inner Pocket",
+      "kimorn Rectangle Trendy Sunglasses for Women Men Retro Trendy Sun Glasses 90’s Vintage Square Frame",
+      "VONMELLI Women Skinny Leather Belt Thin Waist Belt for Women Jeans Dress Fashion Ladies Belt with Gold Buckle",
+      "Silvora Chunky Huggies Silver/Gold/Black Small Hoop Earrings for Women"
+    ]
+  },
+  {
     "batch_id": "batch_20261205_977166",
     "theme_title": "Festive Ivory & Champagne Sparkle Edit",
     "season_label": "Winter Holiday & Party Capsule",
