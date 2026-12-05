@@ -1,5 +1,35 @@
 [
   {
+    "batch_id": "batch_20261205_4edf72",
+    "theme_title": "Festive Slogan & Tartan Accent Edit",
+    "season_label": "Winter Festive Capsule",
+    "published_at": "2026-12-05T08:00:58.888153+00:00",
+    "page_href": "batch_20261205_4edf72.html",
+    "hero_image": "assets/batch_20261205_4edf72/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 6.99,
+    "price_max": 39.99,
+    "categories": [
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Cream / Off-White",
+      "Black",
+      "Gold"
+    ],
+    "item_titles": [
+      "CHICZONE Womens Sweatshirts Crew Neck Pullover Sweaters Casual Comfy Fall Winter Clothes",
+      "COMEOR Women's Full Length Leggings, High Waisted Stretch Cotton Yoga Pants, Opaque Gym & Workout Tights for Running, Fitness & Everyday Wear",
+      "DREAM PAIRS Knee High Platform Chunky Boots for Women",
+      "1PC Y2K Bag, Black Shoulder Handbag for Women",
+      "Silver Hoops Earrings for Women Chunky Small Gold Hoop Earring Hypoallergenic Lightweight Teardrop Oval Thick Huggies Hoop Earrings for Ladies"
+    ]
+  },
+  {
     "batch_id": "batch_20261204_b6cb39",
     "theme_title": "Chocolate & Taupe Sport-Luxe Edit",
     "season_label": "Autumn/Winter Athleisure Capsule",
