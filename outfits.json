@@ -1,5 +1,37 @@
 [
   {
+    "batch_id": "batch_20261208_b0a007",
+    "theme_title": "Sleigh Bells & Sequin Evening Edit",
+    "season_label": "Festive Party Season Capsule",
+    "published_at": "2026-12-08T13:00:54.799149+00:00",
+    "page_href": "batch_20261208_b0a007.html",
+    "hero_image": "assets/batch_20261208_b0a007/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 9.99,
+    "price_max": 52.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Black",
+      "Cream / White",
+      "Gold"
+    ],
+    "item_titles": [
+      "Allegra KWomen Christmas Double Breasted Formal Work Blazer Jacket",
+      "GRECERELLEWomens Long Sleeve Jumpers Lightweight Crew Neck Sweater Tops Casual Soft Knit Pullover for Ladies",
+      "Womens Sequin Shorts High Waist Party Shorts for Women Sparkly Glitter Hot Pants Stretchy Comfortable Bottoms for Club Night Out Festival Costume Black",
+      "ellaSammy Ankle Boots Faux Suede Block Heel Square Toe Memory Foam",
+      "Clutch Bags for Women Cloud Evening Handbag Shoulder Purse",
+      "SilvoraChunky Huggies Silver/Gold/Black Small Hoop Earrings for Women"
+    ]
+  },
+  {
     "batch_id": "batch_20261208_72ba88",
     "theme_title": "Brown Striped Co-Ord & Retro Trainer Edit",
     "season_label": "Autumn/Winter Casual Chic Capsule",
