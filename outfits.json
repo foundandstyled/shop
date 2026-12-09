@@ -1,5 +1,45 @@
 [
   {
+    "batch_id": "batch_20261209_0d870a",
+    "theme_title": "Chocolate Fleece & Wide Denim Edit",
+    "season_label": "Autumn Streetwear Capsule",
+    "published_at": "2026-12-09T13:02:22.196326+00:00",
+    "page_href": "batch_20261209_0d870a.html",
+    "hero_image": "assets/batch_20261209_0d870a/slide_1_hero.png",
+    "item_count": 8,
+    "price_min": 4.49,
+    "price_max": 37.39,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses",
+      "Belt",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Chocolate Brown",
+      "Off-White",
+      "Beige / Brown / White",
+      "Taupe",
+      "Tortoiseshell / Yellow",
+      "Dark Brown / Gold",
+      "Gold / White"
+    ],
+    "item_titles": [
+      "Mountain WarehouseTeddy Womens Half-Zip Fleece Jumper",
+      "Amazon EssentialsWomen's Regular-Fit Short-Sleeve Crewneck T-Shirt, Multipacks",
+      "DokotooJeans for Women High Waisted Stretch Denim Wide Leg Ladies Trousers",
+      "LUCKY STEPWomen Chunky Sneakers Fashion Platform Leather Casual Dad Shoes Comfortable Wedge Walking Sport Sneakers",
+      "LassZoneNylon Crescent Crossbody Bag for Women Slouchy Hobo Shoulder Purse Half Moon Canvas Dumpling Handbags for Travel Daily",
+      "YDAOWKN70s Retro Aviator Sunglasses for Women Men Large Vintage Sunnies",
+      "VONMELLI Women Skinny Leather Belt Thin Waist Belt for Women Jeans Dress Fashion Ladies Belt with Gold Buckle",
+      "TurandossPearl Drop Earrings for Women, Dainty Gold Pearl Earrings"
+    ]
+  },
+  {
     "batch_id": "batch_20261209_68e3a2",
     "theme_title": "Espresso & Plush Fur Festive Edit",
     "season_label": "Winter Party & Cocktail Capsule",
