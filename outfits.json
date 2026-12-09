@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261209_68e3a2",
+    "theme_title": "Espresso & Plush Fur Festive Edit",
+    "season_label": "Winter Party & Cocktail Capsule",
+    "published_at": "2026-12-09T08:00:54.439682+00:00",
+    "page_href": "batch_20261209_68e3a2.html",
+    "hero_image": "assets/batch_20261209_68e3a2/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 9.78,
+    "price_max": 49.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Cream Beige",
+      "Espresso Brown",
+      "Dark Chocolate",
+      "Dark Brown",
+      "Gold & Navy/Black"
+    ],
+    "item_titles": [
+      "AmazhiyuWiner Faux Fur Coat Crop Jacket with Hood for Women UK",
+      "AottoriWomens Thermal Vest Turtle Neck Sleeveless Tops Fitted",
+      "URBAN STITCHTrouser for Women UK Casual Full Length Elasticated High Waist Pants with Stretch Light Weight Summer Straight fit Ladies Pants",
+      "DREAM PAIRSWomen's Kitten Slingback Low Closed Heels",
+      "BAIGIOWomens Handbags Vintage Shoulder Bag Large Shopper Bag, Dark Coffee",
+      "Philip Jones18k Gold Plated 20mm Pave Hoop Earrings Created with Zircondia® Crystals"
+    ]
+  },
+  {
     "batch_id": "batch_20261208_9a60da",
     "theme_title": "Casual Denim & Espresso Flare Edit",
     "season_label": "Spring/Autumn Transition Capsule",
