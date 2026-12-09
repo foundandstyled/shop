@@ -1,5 +1,40 @@
 [
   {
+    "batch_id": "batch_20261209_ccbd88",
+    "theme_title": "Layered Grey Jumper & Tailored Trousers Edit",
+    "season_label": "Autumn/Winter Smart Casual Capsule",
+    "published_at": "2026-12-09T18:30:57.288823+00:00",
+    "page_href": "batch_20261209_ccbd88.html",
+    "hero_image": "assets/batch_20261209_ccbd88/slide_1_hero.png",
+    "item_count": 7,
+    "price_min": 5.99,
+    "price_max": 32.99,
+    "categories": [
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses",
+      "Belt",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Heather Grey",
+      "Black",
+      "White / Black / Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "Arach&ClozJumpers for Women UK Wool Blend Ladies Tops",
+      "GRACE KARINWomen's Wide-Leg Trousers,Business Stretch Trousers, Button High-Waisted Work Trousers with Pockets",
+      "LUCKY STEPWomen's Retro Trainers, Casual Lace-Up Shoes",
+      "Tote Bags for Women, Woven Leather Black Handbags for Women with Zipper, 15.6 Inch Shoulder Bag with Pouch Purse & Velvet Lining, Large Capacity Ladies Handbags for Shopping Travel Work",
+      "ZENOTTICCat Eye Polarised Sunglasses for Women : Retro Oversized UV400",
+      "VONMELLIWomen Skinny Leather Belt Thin Waist Belt for Women Jeans Dress Fashion Ladies Belt with Gold Buckle",
+      "Chunky Gold Hoop Earrings,Hypoallergenic Lightweight Trendy Gold/Silver Chunky Hoop Earrings, Small Thick Oval Open Double Hoop Piercing Earrings for Women Girls"
+    ]
+  },
+  {
     "batch_id": "batch_20261209_0d870a",
     "theme_title": "Chocolate Fleece & Wide Denim Edit",
     "season_label": "Autumn Streetwear Capsule",
