@@ -1,5 +1,36 @@
 [
   {
+    "batch_id": "batch_20261210_0eb3aa",
+    "theme_title": "Festive Ivory & Sequin Glamour",
+    "season_label": "Winter Party Capsule",
+    "published_at": "2026-12-10T13:01:17.301300+00:00",
+    "page_href": "batch_20261210_0eb3aa.html",
+    "hero_image": "assets/batch_20261210_0eb3aa/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 4.49,
+    "price_max": 19.99,
+    "categories": [
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Ivory",
+      "Champagne Gold",
+      "Cream White",
+      "Champagne / Crystal",
+      "Gold"
+    ],
+    "item_titles": [
+      "HAWILANDWomen Off The Shoulder Cropped Knitted Jumper Wrap V Neck Sweater",
+      "WERFORUSequin Skirt for Women Stretchy Sparkly Mini Skirt for Festival",
+      "AnkisWomen Slippers Fluffy Slippers Memory Foam, Cross Band Furry Open Toe Slippers Cozy Plush Home Shoes Indoor Outdoor Anti-Slide Slipper",
+      "Christmas Red Hair Bows Clips for Women",
+      "Gold Dangly Earrings for Women,Spiral Twisted Vine Design for Daily Wear"
+    ]
+  },
+  {
     "batch_id": "batch_20261210_f7f92b",
     "theme_title": "Sequin & Faux Fur Evening Edit",
     "season_label": "Winter Party & Evening Capsule",
