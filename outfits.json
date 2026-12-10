@@ -1,5 +1,37 @@
 [
   {
+    "batch_id": "batch_20261210_9dc264",
+    "theme_title": "Casual Graphic Tee & Wide-Leg Denim Edit",
+    "season_label": "Spring/Summer Everyday Chic Capsule",
+    "published_at": "2026-12-10T18:30:35.357421+00:00",
+    "page_href": "batch_20261210_9dc264.html",
+    "hero_image": "assets/batch_20261210_9dc264/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 12.99,
+    "price_max": 27.99,
+    "categories": [
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Off-White",
+      "Light Blue",
+      "Black",
+      "Black and White",
+      "Gold"
+    ],
+    "item_titles": [
+      "CMTOPOversized T Shirts Women Crew Neck Short Sleeve Summer Tops Women's Cotton Letter Printed T-Shirts Casual Loose Graphic Tee Shirts Tunic Tops",
+      "DokotooWomens Jeans High Waisted Stretchy Denim Wide Leg Ladies Trousers",
+      "ESSEX GLAMWomen's Court Shoes Slingback Ladies Spointed Toe Evening Party Classic Stiletto High Heel Closed Toe Pumps Size 3-8",
+      "KALIDI FANCY FORESTKALIDI Women Clutch Bag Purse Bag Evening Handbag w/ 3D Gold Acrylic Handle",
+      "ALEXCRAFTHoop Earrings Women Gold Silver Twist Chunky U-Shape Geometric Huggie Hoop"
+    ]
+  },
+  {
     "batch_id": "batch_20261210_0eb3aa",
     "theme_title": "Festive Ivory & Sequin Glamour",
     "season_label": "Winter Party Capsule",
