@@ -1,5 +1,38 @@
 [
   {
+    "batch_id": "batch_20261210_f7f92b",
+    "theme_title": "Sequin & Faux Fur Evening Edit",
+    "season_label": "Winter Party & Evening Capsule",
+    "published_at": "2026-12-10T08:01:31.754470+00:00",
+    "page_href": "batch_20261210_f7f92b.html",
+    "hero_image": "assets/batch_20261210_f7f92b/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 4.62,
+    "price_max": 34.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Cream",
+      "Navy Blue",
+      "Light Blue",
+      "Gold"
+    ],
+    "item_titles": [
+      "TuopudaWomen's Faux Fur Jacket Short Winter Coat with Lapel Collar",
+      "DRESSTELLSWomen Sequin Tops Sleeveless Square Neck Sparkly Vest for Party",
+      "DokotooWomens Jeans High Waisted Stretchy Denim Wide Leg Ladies Trousers",
+      "DREAM PAIRSWomen's Kitten Slingback Heels Pumps",
+      "Girly HandbagsGirly Handabgs Womens Large Genuine Suede Leather Shoulder Bag",
+      "Gold Chunky Thick 14K Gold Plated Teardrop Waterdrop Earrings for Women Girls"
+    ]
+  },
+  {
     "batch_id": "batch_20261209_ccbd88",
     "theme_title": "Layered Grey Jumper & Tailored Trousers Edit",
     "season_label": "Autumn/Winter Smart Casual Capsule",
