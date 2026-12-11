@@ -1,5 +1,35 @@
 [
   {
+    "batch_id": "batch_20261211_b7bc6f",
+    "theme_title": "Festive Red Striped Jumper & Mini Skirt Edit",
+    "season_label": "Autumn/Winter Holiday Capsule",
+    "published_at": "2026-12-11T08:00:41.597174+00:00",
+    "page_href": "batch_20261211_b7bc6f.html",
+    "hero_image": "assets/batch_20261211_b7bc6f/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 9.99,
+    "price_max": 35.99,
+    "categories": [
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Red & White",
+      "Black",
+      "Gold"
+    ],
+    "item_titles": [
+      "NOROZEWomen’s Christmas Jumper – Sequin “Sparkle” Slogan with Bow Tie Design, Soft Knitted Festive Pullover Sweater, Novelty Xmas Jumper for Ladies UK",
+      "ZeagooWomens Mini Skirt Casual Pleated Skater Skirt A-Line Short Skirts",
+      "DREAM PAIRSWomen's Chunky Heels Knee High Boots",
+      "MicmoresTote Bag for Women, Large Slouchy Hobo Shoulder Bag, Casual Handbag with Multi-Pockets & Zipper for Work, Travel, School, Shopping",
+      "ADRAMATA14K Gold Plated Chunky Earrings for Women Hoop Earrings"
+    ]
+  },
+  {
     "batch_id": "batch_20261210_9dc264",
     "theme_title": "Casual Graphic Tee & Wide-Leg Denim Edit",
     "season_label": "Spring/Summer Everyday Chic Capsule",
