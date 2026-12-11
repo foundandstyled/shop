@@ -1,5 +1,35 @@
 [
   {
+    "batch_id": "batch_20261211_d9c426",
+    "theme_title": "Embellished Denim & Blazer Evening Edit",
+    "season_label": "Party & Evening Capsule",
+    "published_at": "2026-12-11T18:30:31.812229+00:00",
+    "page_href": "batch_20261211_d9c426.html",
+    "hero_image": "assets/batch_20261211_d9c426/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 9.99,
+    "price_max": 49.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag"
+    ],
+    "colorways": [
+      "Black",
+      "White",
+      "Washed Black"
+    ],
+    "item_titles": [
+      "Ladies Long Sleeve Blazers For Women Work Formal Office Jackets",
+      "GRECERELLEWomens Summer Vest Soft Breathable Cotton Sleeveless Stretch Scoop Neck Lightweight Casual Tank Tops Camisole for Daily Gym Travel for Women UK",
+      "RoskikyWide Leg Jeans for Women UK Trendy High Waisted Stretchy Denim Pants 90S Baggy Jeans Trouser with Pockets",
+      "Women's Sandals Heels Mule Pointed Open Toe High Heels Sandals Sexy Slip on Heeled Summer Casual Wedding Prom Party Comfortable Dressy Shoes 3.74 Inches Heels",
+      "HONGCIGlitter Fashion Beaded Sequin Pearl Clutch Bag for Women - Vintage Beaded Evening Bag, Bridal Bag, Clutch Bags for Wedding, Party"
+    ]
+  },
+  {
     "batch_id": "batch_20261211_65de2f",
     "theme_title": "Lace & Denim Evening Capsule",
     "season_label": "Autumn/Winter Evening Edit",
