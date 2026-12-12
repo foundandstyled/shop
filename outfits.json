@@ -1,5 +1,43 @@
 [
   {
+    "batch_id": "batch_20261212_d8dac5",
+    "theme_title": "Taupe Coat & Ecru Wide-Leg Edit",
+    "season_label": "Autumn/Winter Quiet Luxury Capsule",
+    "published_at": "2026-12-12T08:01:24.611987+00:00",
+    "page_href": "batch_20261212_d8dac5.html",
+    "hero_image": "assets/batch_20261212_d8dac5/slide_1_hero.png",
+    "item_count": 7,
+    "price_min": 6.99,
+    "price_max": 68.72,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Taupe Brown",
+      "Mushroom Brown",
+      "Ecru / Off-White",
+      "Beige & Espresso Brown",
+      "Taupe",
+      "Brown Tortoiseshell",
+      "Gold"
+    ],
+    "item_titles": [
+      "IDEALSANXUNWomens Long Trench Coat Wool Double Breasted Autumn Winter Trench Coat",
+      "BTFBMWomen's Jumpers Fall Oversized Mock Turtle Neck Tops",
+      "DokotooWomen's Wide Leg Jeans High Waisted Stretchy Front Seam Denim Pants",
+      "LUCKY STEPWomen's Retro Trainers, Casual Lace-Up Shoes",
+      "AOSSTAWomens Tote Bag Soft Faux Leather Hobo Shoulder Bucket",
+      "YAMEIZERetro Oval Sunglasses for Women Men Round Vintage UV400 Protection Driving",
+      "ADRAMATA14K Gold Plated Chunky Earrings for Women Hoop Earrings"
+    ]
+  },
+  {
     "batch_id": "batch_20261211_d9c426",
     "theme_title": "Embellished Denim & Blazer Evening Edit",
     "season_label": "Party & Evening Capsule",
