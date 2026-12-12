@@ -1,5 +1,38 @@
 [
   {
+    "batch_id": "batch_20261212_7c4550",
+    "theme_title": "Forest Green & Cognac Winter Tailoring Edit",
+    "season_label": "Winter Capsule",
+    "published_at": "2026-12-12T18:32:02.701922+00:00",
+    "page_href": "batch_20261212_7c4550.html",
+    "hero_image": "assets/batch_20261212_7c4550/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 9.0,
+    "price_max": 79.54,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Forest Green",
+      "Cream",
+      "Cognac Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "ebossyWomen‘s Winter Double Breasted Wool Coat Elegant Notched Lapel Belted Maxi Long Pea Trench Coat",
+      "GeGekokoWomen's Turtleneck Sweaters Long Sleeve Soft Jumper",
+      "Women Wide Leg Trousers High Waisted Tailored Business Pants",
+      "ONLYWomen's 15184295Boots",
+      "Tote Handbags for Women Retro Soft Leather Hobo Purses Fashion Crossbody Large Shoulder Bags Brown",
+      "Philip Jones18k Gold Plated Thick Twisted Hoop Earrings"
+    ]
+  },
+  {
     "batch_id": "batch_20261212_14a1fa",
     "theme_title": "Monochrome Leopard & Corset Edit",
     "season_label": "Autumn/Winter After-Hours Capsule",
