@@ -1,5 +1,37 @@
 [
   {
+    "batch_id": "batch_20261212_14a1fa",
+    "theme_title": "Monochrome Leopard & Corset Edit",
+    "season_label": "Autumn/Winter After-Hours Capsule",
+    "published_at": "2026-12-12T13:01:19.249750+00:00",
+    "page_href": "batch_20261212_14a1fa.html",
+    "hero_image": "assets/batch_20261212_14a1fa/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 8.07,
+    "price_max": 66.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Belt"
+    ],
+    "colorways": [
+      "Off-White & Black",
+      "Black",
+      "Washed Black"
+    ],
+    "item_titles": [
+      "BEAUTELICATEWomen’s Faux Fur Teddy Coat Fluffy Lapels Leopard Print Mid-Length Double Breasted Long Sleeve Lined Jacket Coatigan Winter Loose-fit Casual Leisure Overcoat With Pockets",
+      "LILLUSORYLace Mesh Corset for Women UK Going Out Crop Vests Tops",
+      "EMMIOLWide Leg Jeans for Women High Waisted Stretch Baggy Denim Trousers",
+      "LilleyWomens Black Zip Up Heeled Ankle Boot",
+      "FecialyFluffy Evening Handbags for Women Fuzzy Clutch Purse Faux Fur Crossbody Bag",
+      "WHIPPYWomen Leather Belts Fashion Waist Belt Classic Ladies Leather Belts for Jeans Trousers Dresses with Gold Buckle"
+    ]
+  },
+  {
     "batch_id": "batch_20261212_d8dac5",
     "theme_title": "Taupe Coat & Ecru Wide-Leg Edit",
     "season_label": "Autumn/Winter Quiet Luxury Capsule",
