@@ -1,5 +1,40 @@
 [
   {
+    "batch_id": "batch_20261214_928945",
+    "theme_title": "Espresso Monochrome & Suede Edit",
+    "season_label": "Autumn/Winter Capsule",
+    "published_at": "2026-12-14T18:30:52.699727+00:00",
+    "page_href": "batch_20261214_928945.html",
+    "hero_image": "assets/batch_20261214_928945/slide_1_hero.png",
+    "item_count": 7,
+    "price_min": 4.09,
+    "price_max": 53.04,
+    "categories": [
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses",
+      "Watch",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Dark Chocolate Brown",
+      "Espresso Brown",
+      "Dark Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "HAWILANDWomen Off The Shoulder Cropped Knitted Jumper Wrap V Neck Sweater",
+      "Women's Satin Midi Skirt High Waisted with Side Slit - Silky A-Line Bias Cut Flowy Skirt for Work, Party & Wedding Guest",
+      "DREAM PAIRSWomen Suede Knee High Boots",
+      "Italian Suede Leather Crossbody Bag for Women – Handmade Camera Bag with Tassel, Adjustable Strap, Everyday Small Shoulder Bag",
+      "LJCZKARetro Oval Sunglasses for Women 90s Vintage Oval Sunglasses Trendy y2k Shades UV400 Protection",
+      "CIVOSmall Watches for Women Vintage: Jewelry Bracelet Oval Roman Dial",
+      "1 Pairs Chunky Gold Earrings,Vintage Hammered Chunky Gold Earrings for Women,Large Long Teardrop Pleated Dangling Earings,Big Fashion irregular dangle Jewellery for Women and Girls"
+    ]
+  },
+  {
     "batch_id": "batch_20261214_53c1aa",
     "theme_title": "Deep Plum & Slate Grey Tailoring Edit",
     "season_label": "Winter Capsule",
