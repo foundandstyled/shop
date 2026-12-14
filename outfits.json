@@ -1,5 +1,40 @@
 [
   {
+    "batch_id": "batch_20261214_53c1aa",
+    "theme_title": "Deep Plum & Slate Grey Tailoring Edit",
+    "season_label": "Winter Capsule",
+    "published_at": "2026-12-14T13:00:31.524021+00:00",
+    "page_href": "batch_20261214_53c1aa.html",
+    "hero_image": "assets/batch_20261214_53c1aa/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 7.65,
+    "price_max": 71.21,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Deep Plum",
+      "Ivory White",
+      "Slate Grey",
+      "Black",
+      "Charcoal Grey",
+      "Silver"
+    ],
+    "item_titles": [
+      "IDEALSANXUNWomens Long Trench Coat Wool Double Breasted Autumn Winter Trench Coat",
+      "ChanyarnWomen's 100% Merino Wool Turtleneck Jumper 2024 First-Line Ready to Wear Long Sleeve Seamless Knit Pullover",
+      "Women Wide Leg Trousers High Waisted Tailored Business Pants",
+      "ziitopAnkle Boots for Women Waterproof Walking Boots Fashion Chelsea Booties Side Zip Low Heel Shoes Pointed Toe Casual Short Booties",
+      "Women's Tote Bag Large Handbag Soft Leather Simple Shoulder Bag with Zipper for School Work Leisure (A-Grey)",
+      "PABBEUSilver Hoops Earrings for Women Hypoallergenic Twisted Hoops Earring"
+    ]
+  },
+  {
     "batch_id": "batch_20261214_58429b",
     "theme_title": "Espresso Striped Polo & Cream Puffer Edit",
     "season_label": "Autumn/Winter Casual Capsule",
