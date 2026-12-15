@@ -1,5 +1,40 @@
 [
   {
+    "batch_id": "batch_20261215_44235c",
+    "theme_title": "Monochrome Taupe & Espresso Luxe Edit",
+    "season_label": "Autumn/Winter Urban Luxe Capsule",
+    "published_at": "2026-12-15T18:31:14.377312+00:00",
+    "page_href": "batch_20261215_44235c.html",
+    "hero_image": "assets/batch_20261215_44235c/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 8.49,
+    "price_max": 39.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Taupe Brown",
+      "Taupe / Soft Brown",
+      "Dark Espresso Brown",
+      "Taupe / Beige / Grey",
+      "Espresso Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "Women's Winter Casual Padded Full Zip Stand Collar Long Sleeve Puffer Jackets Coat Short Down Warm Quilted Jacket",
+      "Amazon EssentialsWomen's Regular-Fit Soft Cotton Cable Knit Ribbed Crew-Neck Jumper",
+      "SINOPHANTHigh Waisted Leggings for Women Workout Gym Yoga",
+      "SkechersWomen's Trail Altitude 2.0 Trainer",
+      "Slouchy Suede Shoulder Bag Slouchy Suede Shoulder Bags Suede Hobo Bags",
+      "ADRAMATA14K Gold Plated Chunky Earrings for Women Hoop Earrings"
+    ]
+  },
+  {
     "batch_id": "batch_20261215_71638c",
     "theme_title": "Gold-Embellished Evening & Party Edit",
     "season_label": "Autumn/Winter Glamour Capsule",
