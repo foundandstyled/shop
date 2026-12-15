@@ -1,5 +1,35 @@
 [
   {
+    "batch_id": "batch_20261215_ed05e9",
+    "theme_title": "Elevated Chocolate & Cream Leisure Edit",
+    "season_label": "Autumn/Winter Off-Duty Capsule",
+    "published_at": "2026-12-15T08:01:31.574095+00:00",
+    "page_href": "batch_20261215_ed05e9.html",
+    "hero_image": "assets/batch_20261215_ed05e9/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 19.45,
+    "price_max": 67.76,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag"
+    ],
+    "colorways": [
+      "Oatmeal Cream",
+      "Chocolate Brown",
+      "Beige / Burgundy"
+    ],
+    "item_titles": [
+      "IDEALSANXUNWomens Long Trench Coat Wool Double Breasted Autumn Winter Trench Coat",
+      "KISSMODAWomen Hoodies Long Sleeve Kangaroo Pocket Pullover Trendy Basic Oversized Sweatshirts",
+      "PINSPARKWomens Jogging Bottoms High Waist Sweatpants Wide Leg with Pockets",
+      "LUCKY STEPWomen's Platform Trainers,Gum Sole Shoes",
+      "NictionSuede Woven Tote Bag for Women PU Leather Hobo Bags Casual Crossbody Purse Shoulder Satchel Bag Top Handle Tote Handbag"
+    ]
+  },
+  {
     "batch_id": "batch_20261214_928945",
     "theme_title": "Espresso Monochrome & Suede Edit",
     "season_label": "Autumn/Winter Capsule",
