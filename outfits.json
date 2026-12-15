@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261215_71638c",
+    "theme_title": "Gold-Embellished Evening & Party Edit",
+    "season_label": "Autumn/Winter Glamour Capsule",
+    "published_at": "2026-12-15T13:01:08.469048+00:00",
+    "page_href": "batch_20261215_71638c.html",
+    "hero_image": "assets/batch_20261215_71638c/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 13.29,
+    "price_max": 68.51,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Black",
+      "Black / Gold",
+      "Washed Black",
+      "Black & Gold",
+      "Gold"
+    ],
+    "item_titles": [
+      "CHARTOUWomen's Winter Jacket Double-Breasted Wool Blend Warm Long Trench Coat",
+      "GRACE KARINWomen's Sequin Tops Elegant U Neck Sleeveless Party Club Vest",
+      "EMMIOLWide Leg Jeans for Women High Waisted Stretch Baggy Denim Trousers",
+      "ESSEX GLAMWomen's Court Shoes Slingback Ladies Spointed Toe Evening Party Classic Stiletto High Heel Closed Toe Pumps Size 3-8",
+      "Clutch Bags for Women, Patent Envelope Evening Handbag with Pleated Design, Metallic Clutch Bag with Detachable Chain, Shiny Crossbody Shoulder Bag for Wedding Party Formal Prom",
+      "SilvoraChunky Huggies Silver/Gold/Black Small Hoop Earrings for Women"
+    ]
+  },
+  {
     "batch_id": "batch_20261215_ed05e9",
     "theme_title": "Elevated Chocolate & Cream Leisure Edit",
     "season_label": "Autumn/Winter Off-Duty Capsule",
