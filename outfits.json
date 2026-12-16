@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261216_0181e8",
+    "theme_title": "Deep Olive & Ecru Winter Tailoring Edit",
+    "season_label": "Winter Capsule 2026",
+    "published_at": "2026-12-16T18:31:27.998991+00:00",
+    "page_href": "batch_20261216_0181e8.html",
+    "hero_image": "assets/batch_20261216_0181e8/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 16.99,
+    "price_max": 82.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Watch"
+    ],
+    "colorways": [
+      "Deep Olive Green",
+      "Buttercream / Ivory",
+      "Ecru / Off-White",
+      "Warm Tan Brown",
+      "Polished Gold"
+    ],
+    "item_titles": [
+      "IDEALSANXUNWomens Long Trench Coat Wool Double Breasted Autumn Winter Trench Coat",
+      "ZeagooWomen's Turtle Neck Jumpers Long Sleeve Knitted Sweaters Fall Winter",
+      "Women Wide Leg Trousers High Waisted Tailored Business Pants",
+      "DREAM PAIRSWomen's Square Toe Ankle Boots",
+      "Lloyd BakerLondon – LALITAH Leather Tote Bag: Women's Timeless Modern Design in 100% Genuine Full Grain Leather with a Full Zip Closure",
+      "RADLEYWomens Gold Plated Mesh Strap Analogue Quartz Watch"
+    ]
+  },
+  {
     "batch_id": "batch_20261216_c8a0b1",
     "theme_title": "Slate Grey & Ice Blue Tailored Edit",
     "season_label": "Winter Capsule 2026",
