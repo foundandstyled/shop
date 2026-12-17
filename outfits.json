@@ -1,5 +1,38 @@
 [
   {
+    "batch_id": "batch_20261217_0fc0a1",
+    "theme_title": "Sage Green & Dark Mocha Winter Tailoring Edit",
+    "season_label": "Winter Capsule",
+    "published_at": "2026-12-17T18:31:53.050564+00:00",
+    "page_href": "batch_20261217_0fc0a1.html",
+    "hero_image": "assets/batch_20261217_0fc0a1/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 7.8,
+    "price_max": 61.59,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Sage Green",
+      "Ivory Cream",
+      "Dark Mocha Brown",
+      "Polished Gold"
+    ],
+    "item_titles": [
+      "CHARTOUWomen's Winter Jacket Double-Breasted Wool Blend Warm Long Trench Coat",
+      "Amazon EssentialsWomen's Regular-Fit Lightweight Long-Sleeve Mock Neck Jumper",
+      "Women Wide Leg Trousers High Waisted Tailored Business Pants",
+      "ziitopAnkle Boots for Women Waterproof Walking Boots Fashion Chelsea Booties Side Zip Low Heel Shoes Pointed Toe Casual Short Booties",
+      "RAINSMOREHandbags for Women Waterproof Ladies Handbags PU Leather 13 Inch Women's Top-Handle Bags Medium Womens Shoulder Bags Fashion Tote Bag for Work Business Casual Dark Brown",
+      "18K Earrings Dupes, Chunky Gold Hoop Earrings for Women, Lightweight Waterdrop Teardrop Hoops, Hypoallergenic Gold Plated Fashion Jewelry for Women Gift"
+    ]
+  },
+  {
     "batch_id": "batch_20261217_a597ee",
     "theme_title": "Deep Navy & Honey Caramel Winter Edit",
     "season_label": "Winter Capsule 2026",
