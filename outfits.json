@@ -1,5 +1,35 @@
 [
   {
+    "batch_id": "batch_20261217_d3bcf1",
+    "theme_title": "Leopard Print & Tailored Shorts Edit",
+    "season_label": "Autumn Evening & Statement Capsule",
+    "published_at": "2026-12-17T08:01:10.414174+00:00",
+    "page_href": "batch_20261217_d3bcf1.html",
+    "hero_image": "assets/batch_20261217_d3bcf1/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 11.89,
+    "price_max": 29.18,
+    "categories": [
+      "Outerwear",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Leopard Print",
+      "Black",
+      "Gold"
+    ],
+    "item_titles": [
+      "PIECESBlazer PCBOZZY Leopard",
+      "HAWILANDWomen High Waisted Tailored Shorts Ladies Wide Leg Work Shorts",
+      "ESSEX GLAMWomen's Court Shoes Slingback Ladies Spointed Toe Evening Party Classic Stiletto High Heel Closed Toe Pumps Size 3-8",
+      "Small Satin Japanese Knot Bag for Women Evening Clutch Purse",
+      "ALEXCRAFTGold Silver Hoop Earrings Women U-Shape Rhombus Wave Octagonal Hoop Earring"
+    ]
+  },
+  {
     "batch_id": "batch_20261216_0181e8",
     "theme_title": "Deep Olive & Ecru Winter Tailoring Edit",
     "season_label": "Winter Capsule 2026",
