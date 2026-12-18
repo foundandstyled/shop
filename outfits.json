@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261218_381325",
+    "theme_title": "Chocolate & Oatmeal Winter Luxe Edit",
+    "season_label": "Autumn/Winter Cozy Luxe Capsule",
+    "published_at": "2026-12-18T08:01:02.310988+00:00",
+    "page_href": "batch_20261218_381325.html",
+    "hero_image": "assets/batch_20261218_381325/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 5.64,
+    "price_max": 42.49,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Chocolate Brown",
+      "Oatmeal Beige",
+      "Brown / Cream / Beige",
+      "Dark Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "PUFFITWomen Puffer Jacket Hood Winter Water Repellent Wind-resistant Ladies Classic Quilted Padded Coat Big Pocket",
+      "KISSMODAWomen Quarter Zip Cable Knit Jumper Long Sleeve Ribbed Pullover",
+      "CUPSHEWomens Knit Trousers High Waist Wide Leg Elastic Waist Lounge Pants",
+      "LUCKY STEPWomen's Chunky Platform Trainers, Casual Lace-Up Shoes",
+      "HiTotesSuede Tote Bag - Brown Suede Hobo Shoulder Bag for Women - Fall Slouchy Large Work Tote Handbag",
+      "Gold Jellyfish Seashell Stud Earrings for Women - Chunky Conch Shell Earrings, Ocean-Inspired Beach & Summer Themed Jewelry"
+    ]
+  },
+  {
     "batch_id": "batch_20261217_0fc0a1",
     "theme_title": "Sage Green & Dark Mocha Winter Tailoring Edit",
     "season_label": "Winter Capsule",
