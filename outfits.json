@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261218_c43bf9",
+    "theme_title": "Cosy Alpine Athleisure Edit",
+    "season_label": "Autumn/Winter Casual Capsule",
+    "published_at": "2026-12-18T18:30:56.020471+00:00",
+    "page_href": "batch_20261218_c43bf9.html",
+    "hero_image": "assets/batch_20261218_c43bf9/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 6.99,
+    "price_max": 61.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses"
+    ],
+    "colorways": [
+      "Cream & Brown",
+      "Chocolate Brown",
+      "Dark Brown",
+      "Taupe",
+      "Black"
+    ],
+    "item_titles": [
+      "IWOLLENCEFleece Jacket Women Ladies Jackets Full Zip",
+      "Tommy HilfigerWomen Slim Cody C-Nk Ss Ww0Ww40587 S/S T-Shirt, Brown (Chocolate), L",
+      "Womens Wide Leg Joggers UK, High Waist Side Stripe Tracksuit Bottoms",
+      "ReebokUnisex Reebok Court RetroSneaker",
+      "befenLarge Tote Bag Genuine Leather Handbags for Women with Laptop Pocket",
+      "PersepolisFashion Retro Y2k Rectangle Sunglasses Shades Sun Glasses Vintage Women UV400"
+    ]
+  },
+  {
     "batch_id": "batch_20261218_f6ab3a",
     "theme_title": "Zebra Accent & Wide-Leg Denim Edit",
     "season_label": "Autumn/Winter Capsule",
