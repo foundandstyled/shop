@@ -1,5 +1,43 @@
 [
   {
+    "batch_id": "batch_20261219_7b6a4a",
+    "theme_title": "Leopard Fleece & Espresso Casual Edit",
+    "season_label": "Autumn/Winter Streetstyle Capsule",
+    "published_at": "2026-12-19T13:01:26.125397+00:00",
+    "page_href": "batch_20261219_7b6a4a.html",
+    "hero_image": "assets/batch_20261219_7b6a4a/slide_1_hero.png",
+    "item_count": 7,
+    "price_min": 5.63,
+    "price_max": 60.0,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Brown Leopard Print",
+      "Chocolate Brown",
+      "Espresso Brown",
+      "Dark Brown and Cream",
+      "Dark Brown",
+      "Gold and Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "Women's Winter Fleece Jumper Teddy Jacket Sweatshirt Autumn Fluffy Jumper with 1/4 Zip Fleece Soft Long Sleeve Shirt with Pockets Tops",
+      "AottoriWomens Long Sleeve Tops Round Neck Base Layer Shirts Basic Fitted",
+      "SINOPHANTHigh Waisted Leggings for Women Workout Gym Yoga",
+      "adidasVL Court LO Shoes",
+      "Crescent Bag for Women, Nylon Dumpling Bag Hobos Crossbody Bag Portable Crescent Bag Chest Bag Shoulder Bag with Adjustable Strap for Daily Use",
+      "EyelevelColonel Aviator Men's Sunglasses",
+      "FIOROYALChunky 14K Gold Plated Hoop Earrings for Women"
+    ]
+  },
+  {
     "batch_id": "batch_20261219_cfa1ae",
     "theme_title": "Monochrome Espresso Teddy & Sport Edit",
     "season_label": "Autumn/Winter Off-Duty Capsule",
