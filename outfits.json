@@ -1,5 +1,38 @@
 [
   {
+    "batch_id": "batch_20261219_42d78c",
+    "theme_title": "Espresso & Powder Blue Winter Edit",
+    "season_label": "Winter Capsule",
+    "published_at": "2026-12-19T18:31:20.149910+00:00",
+    "page_href": "batch_20261219_42d78c.html",
+    "hero_image": "assets/batch_20261219_42d78c/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 19.99,
+    "price_max": 77.29,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Dark Espresso Brown",
+      "Soft Powder Blue",
+      "Cream",
+      "Polished Silver"
+    ],
+    "item_titles": [
+      "IDEALSANXUNWomens Long Trench Coat Wool Double Breasted Autumn Winter Trench Coat",
+      "XnovaWinter Jumpers for Women Turtleneck Cable Knit Sweaters Ladies Long Sleeve Tops Warm Chunky Jumper Roll Neck Slim Fit Pullover Knitwear",
+      "Women Wide Leg Trousers High Waisted Tailored Business Pants",
+      "DREAM PAIRSWomen's Square Toe Block Heel Ankle Boots",
+      "HiTotesSuede Tote Bag - Brown Suede Hobo Shoulder Bag for Women - Fall Slouchy Large Work Tote Handbag",
+      "ReffeerSterling Silver Chunky Hoop Earrings - Thick Teardrop Hoops"
+    ]
+  },
+  {
     "batch_id": "batch_20261219_7b6a4a",
     "theme_title": "Leopard Fleece & Espresso Casual Edit",
     "season_label": "Autumn/Winter Streetstyle Capsule",
