@@ -1,5 +1,37 @@
 [
   {
+    "batch_id": "batch_20261219_cfa1ae",
+    "theme_title": "Monochrome Espresso Teddy & Sport Edit",
+    "season_label": "Autumn/Winter Off-Duty Capsule",
+    "published_at": "2026-12-19T08:00:54.229328+00:00",
+    "page_href": "batch_20261219_cfa1ae.html",
+    "hero_image": "assets/batch_20261219_cfa1ae/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 13.22,
+    "price_max": 38.84,
+    "categories": [
+      "Outerwear",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Espresso Brown",
+      "Dark Brown",
+      "Silver & Brown",
+      "Chocolate Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "IWOLLENCEFleece Jacket Women Ladies Jackets Full Zip",
+      "ACTINPUTLeggings for Women Soft High Waisted Tummy Control Leggings Gym Sports Workout Running Yoga Pants",
+      "SkechersWomen's Go Run Consistent 2.0 Retro StrideSneaker",
+      "Large Tote Bag for Women, Faux Suede Hobo Shoulder Bag",
+      "ElliEarrings Ladies Creoles Grooves Texture Chunky Gold Coloured"
+    ]
+  },
+  {
     "batch_id": "batch_20261218_c43bf9",
     "theme_title": "Cosy Alpine Athleisure Edit",
     "season_label": "Autumn/Winter Casual Capsule",
