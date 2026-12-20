@@ -1,5 +1,40 @@
 [
   {
+    "batch_id": "batch_20261220_1939cc",
+    "theme_title": "Espresso Teddy & Tonal Winter Luxe",
+    "season_label": "Autumn/Winter Capsule",
+    "published_at": "2026-12-20T13:00:35.331523+00:00",
+    "page_href": "batch_20261220_1939cc.html",
+    "hero_image": "assets/batch_20261220_1939cc/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 6.47,
+    "price_max": 32.48,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Espresso & Cream",
+      "Cream",
+      "Dark Chocolate Brown",
+      "Espresso Brown",
+      "Dark Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "BesserBayWomen's Winter Stand-Up Collar Teddy Fleece Jacket Warm with Full Zip Plush Jacket S-XXL",
+      "AottoriWomens Long Sleeve Tops Crew Neck Ribbed Shirts UK Slim Fit",
+      "SINOPHANTHigh Waisted Leggings for Women Workout Gym Yoga",
+      "JIASUQIWomens Wide Suede Clogs Slip on Diabetic Mules for Swollen Edema Comfort Zero Drop Potato Shoes Slippers with Adjuatable Buckle Indoor & Outdoor",
+      "GladdonWomen’s Faux Leather Shoulder Bag Hobo Style Large Crossbody Handbag with Zipped Pockets and Wristlet Purse",
+      "18K Earrings Dupes, Chunky Gold Hoop Earrings for Women, Lightweight Waterdrop Teardrop Hoops, Hypoallergenic Gold Plated Fashion Jewelry for Women Gift"
+    ]
+  },
+  {
     "batch_id": "batch_20261220_9503fe",
     "theme_title": "Festive Glam Cream & Sequins Edit",
     "season_label": "Winter Party & Festive Celebration Capsule",
