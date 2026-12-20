@@ -1,5 +1,34 @@
 [
   {
+    "batch_id": "batch_20261220_9503fe",
+    "theme_title": "Festive Glam Cream & Sequins Edit",
+    "season_label": "Winter Party & Festive Celebration Capsule",
+    "published_at": "2026-12-20T08:01:03.430369+00:00",
+    "page_href": "batch_20261220_9503fe.html",
+    "hero_image": "assets/batch_20261220_9503fe/slide_1_hero.png",
+    "item_count": 4,
+    "price_min": 5.165,
+    "price_max": 32.99,
+    "categories": [
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Cream",
+      "Champagne Cream",
+      "Taupe Beige",
+      "Crystal / Silver"
+    ],
+    "item_titles": [
+      "GRECERELLEWomen's Cardigans Soft Long Sleeves Oversized Jumpers Ladies Loose Chunky Cardigan Crew Neck Knit Sweater with Buttons for Women UK,Autumn,Winter, Spring",
+      "WERFORUSequin Skirt for Women Stretchy Sparkly Mini Skirt for Festival",
+      "Allegra KWomen Stripe Bow Pointed Toe Chunky Heel Slip On Mules",
+      "Silver Hair Bow for Women Girls Sparkly Rhinestone Hair Clips for Long Short Curly Thin Hair French Big Bling Ribbon Bowknot Alligator Hair Clips Fashion Wedding Party Hair Styling Accessories"
+    ]
+  },
+  {
     "batch_id": "batch_20261219_42d78c",
     "theme_title": "Espresso & Powder Blue Winter Edit",
     "season_label": "Winter Capsule",
