@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261220_6ca7d2",
+    "theme_title": "Emerald Wool & Charcoal Tailoring Edit",
+    "season_label": "Winter 2026 Capsule",
+    "published_at": "2026-12-20T18:31:28.397485+00:00",
+    "page_href": "batch_20261220_6ca7d2.html",
+    "hero_image": "assets/batch_20261220_6ca7d2/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 9.2,
+    "price_max": 103.95,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Emerald Green",
+      "Heather Grey",
+      "Charcoal Grey",
+      "Black",
+      "Polished Silver"
+    ],
+    "item_titles": [
+      "ebossyWomen‘s Winter Double Breasted Wool Coat Elegant Notched Lapel Belted Maxi Long Pea Trench Coat",
+      "Amazon EssentialsWomen's Regular-Fit Lightweight Long-Sleeve Mock Neck Jumper",
+      "Women Wide Leg Trousers High Waisted Tailored Business Pants",
+      "Amazon EssentialsWomen's Stretch Ankle Boots with Low Block Heel",
+      "Catwalk Collection HandbagsGenuine Leather Shoulder Bag - Victoria",
+      "Silver Hoop Earrings for Women, 925 Sterling Silver Open Hoops Earrings, Hypoallergenic Silver Chunky Hoop Earrings, Lightweight Trendy Twisted Hoops Silver Cuff Stud Earrings for Girls"
+    ]
+  },
+  {
     "batch_id": "batch_20261220_1939cc",
     "theme_title": "Espresso Teddy & Tonal Winter Luxe",
     "season_label": "Autumn/Winter Capsule",
