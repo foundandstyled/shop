@@ -1,5 +1,38 @@
 [
   {
+    "batch_id": "batch_20261221_7c7f88",
+    "theme_title": "Deep Teal & Warm Oat Winter Edit",
+    "season_label": "Winter Capsule",
+    "published_at": "2026-12-21T13:00:30.575305+00:00",
+    "page_href": "batch_20261221_7c7f88.html",
+    "hero_image": "assets/batch_20261221_7c7f88/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 13.99,
+    "price_max": 106.35,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Deep Teal",
+      "Warm Oat",
+      "Cognac Brown",
+      "Polished Gold"
+    ],
+    "item_titles": [
+      "IDEALSANXUNWomens Long Trench Coat Wool Double Breasted Autumn Winter Trench Coat",
+      "Amazon EssentialsWomen's Slim-Fit Lightweight Long-Sleeve Turtleneck Jumper",
+      "Women Wide Leg Trousers High Waisted Tailored Business Pants",
+      "NaturalizerWomens Icy Heeled Ankle Boots",
+      "The Chesterfield Brandshopper bag laptop bag with laptop compartment Monza Shopper Cognac terracotta",
+      "Gold Chunky Thick 14K Gold Plated Teardrop Waterdrop Earrings for Women Girls"
+    ]
+  },
+  {
     "batch_id": "batch_20261221_2a3d62",
     "theme_title": "Espresso & Stripe Leggings Blueprint",
     "season_label": "Autumn/Winter Capsule",
