@@ -1,5 +1,42 @@
 [
   {
+    "batch_id": "batch_20261221_5df216",
+    "theme_title": "Plaid Fleece & Espresso Rib Knit Edit",
+    "season_label": "Winter Apres-Ski Capsule",
+    "published_at": "2026-12-21T18:33:11.206965+00:00",
+    "page_href": "batch_20261221_5df216.html",
+    "hero_image": "assets/batch_20261221_5df216/slide_1_hero.png",
+    "item_count": 7,
+    "price_min": 4.99,
+    "price_max": 42.95,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Brown and Cream",
+      "Cream",
+      "Espresso Brown",
+      "Brown",
+      "Tortoiseshell and Light Blue",
+      "Light Blue"
+    ],
+    "item_titles": [
+      "iChunhua1/2 Zip Fleece Sweatshirt Stand Collar Teddy Jacket with Pockets",
+      "Amazon EssentialsWomen's Slim-Fit Lightweight Long-Sleeve Turtleneck Jumper",
+      "VALANDYCreamlush High Waisted Leggings for Women",
+      "Harry HallNeoprene Wellington - Dependable and Durable Ladies Outdoor Boots with Snug-Fit, Easy to Clean, Perfect for Horse Owners - Comfortable & True to Size",
+      "EslcorriWomens Crossbody Bag Suede Shoulder Handbag Chain Hobo Purse",
+      "CARFIARetro Round Sunglasses for Women Polarised Outdoor Activities CA508",
+      "BeechfieldUnisex B045 Cuffed Beanie"
+    ]
+  },
+  {
     "batch_id": "batch_20261221_7c7f88",
     "theme_title": "Deep Teal & Warm Oat Winter Edit",
     "season_label": "Winter Capsule",
