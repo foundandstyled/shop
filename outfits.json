@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261222_b8b74c",
+    "theme_title": "Cozy Beige Faux Fur & Suede Loungewear Edit",
+    "season_label": "Autumn/Winter Casual Luxe Capsule",
+    "published_at": "2026-12-22T13:02:28.997124+00:00",
+    "page_href": "batch_20261222_b8b74c.html",
+    "hero_image": "assets/batch_20261222_b8b74c/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 5.55,
+    "price_max": 39.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses"
+    ],
+    "colorways": [
+      "Beige",
+      "Light Beige",
+      "Cream / Tan",
+      "Chocolate Brown",
+      "Gold / Brown Tint"
+    ],
+    "item_titles": [
+      "AmazhiyuWomen Faux Fur Coat Long Sleeve Lapel Zipper Warm Fluffy Outerwear",
+      "Blu ApparelWomens 1/4 Zip Fleece Sweater Heavy Weight Hiking Outdoor Camping Warm Jumper for Women Pullover Half Zip Cosy Coat",
+      "PINSPARKWomen's Jogging Bottoms High Waist Sports Trousers Wide Leg Sweatpants with Elastic Waistband Yoga Trousers Training",
+      "LUCKY STEPWomen's Fashion Sneakers Low Profile Trending Lightweight Comfortable Casual Walking Workout Retro Athletic Low Top Tennis Shoes",
+      "HiTotesSuede Tote Bag - Brown Suede Hobo Shoulder Bag for Women - Fall Slouchy Large Work Tote Handbag",
+      "EyelevelSergeant Pilot Style Unisex Adult Sunglasses Brown One Size"
+    ]
+  },
+  {
     "batch_id": "batch_20261221_5df216",
     "theme_title": "Plaid Fleece & Espresso Rib Knit Edit",
     "season_label": "Winter Apres-Ski Capsule",
