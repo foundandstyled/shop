@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261223_7bbf0d",
+    "theme_title": "Fair Isle Fleece & Espresso Leggings Edit",
+    "season_label": "Winter Cozy Chic Capsule",
+    "published_at": "2026-12-23T13:00:43.740280+00:00",
+    "page_href": "batch_20261223_7bbf0d.html",
+    "hero_image": "assets/batch_20261223_7bbf0d/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 5.54,
+    "price_max": 21.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses"
+    ],
+    "colorways": [
+      "Beige & Espresso",
+      "Cream",
+      "Espresso Brown",
+      "Chestnut Beige",
+      "Brown & Black"
+    ],
+    "item_titles": [
+      "Womens Teddy Fleece Hoodies Jacket Fluffy Winter Coats Full Zip",
+      "IWOLLENCEThermal Tops Womens Mock Neck",
+      "ACTINPUTLeggings for Women Soft High Waisted Tummy Control Leggings Gym Sports Workout Running Yoga Pants",
+      "Shoes By Emma Womens Platform Chunky Sole Faux Suede Fleece and Faux Fur Lined Braided Trim Mule Slipper Boots",
+      "AucuuCrescent Bag, Nylon Dumpling Bag for Women, Hobos Crossbody Bag with Adjustable Strap, Women's Casual Messenger Bag, Solid Color Chest Bag Shoulder Bag for Daily Use",
+      "EyelevelSergeant Pilot Style Unisex Adult Sunglasses Brown One Size"
+    ]
+  },
+  {
     "batch_id": "batch_20261223_90f62b",
     "theme_title": "Cosy Christmas Knit Loungewear Edit",
     "season_label": "Autumn/Winter Loungewear Capsule",
