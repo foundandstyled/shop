@@ -1,5 +1,37 @@
 [
   {
+    "batch_id": "batch_20261224_5e722d",
+    "theme_title": "Off-White Sherpa & Oatmeal Knit Winter Edit",
+    "season_label": "Autumn/Winter Cozy Luxe Capsule",
+    "published_at": "2026-12-24T18:30:44.510504+00:00",
+    "page_href": "batch_20261224_5e722d.html",
+    "hero_image": "assets/batch_20261224_5e722d/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 14.99,
+    "price_max": 33.96,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Sunglasses"
+    ],
+    "colorways": [
+      "Off-White",
+      "Oatmeal Beige",
+      "Taupe Beige",
+      "Beige",
+      "Black / Gradient Tan"
+    ],
+    "item_titles": [
+      "Women's Teddy Fleece Hoodie Soft Fluffy Sherpa Jacket Warm Zip Up Long Sleeve Coat with Pockets for Autumn and Winter",
+      "ZeagooWomens Jumper Turtleneck Sweaters Knit Tops Soft Pullover Winter",
+      "JOYSPELSWomen's Seamless Ruched Scrunch Lifting Gym Leggings",
+      "HananiWomen's Winter Snow Boots Ankle Waterproof Fur Lined Leather Walking Boots Lace Up Zipper Lightweight Outdoor Ladies Warm Shoes Non Slip Mid Calf Boots",
+      "ANYLUVPilot Sunglasses-Mens Polarised Sunglasses-Womens: UV400 Protection Sun glasses Metal Frame for Driving Running Hiking"
+    ]
+  },
+  {
     "batch_id": "batch_20261224_ff83d0",
     "theme_title": "Taupe Knit & Minimalist Black Mini Edit",
     "season_label": "Autumn/Winter Quiet Luxury Capsule",
