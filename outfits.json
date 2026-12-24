@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261224_d5224e",
+    "theme_title": "Rich Mulberry & Buttercream Tailored Edit",
+    "season_label": "Winter Capsule",
+    "published_at": "2026-12-24T08:01:20.544121+00:00",
+    "page_href": "batch_20261224_d5224e.html",
+    "hero_image": "assets/batch_20261224_d5224e/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 9.0,
+    "price_max": 89.6088,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Mulberry Wine",
+      "Buttercream Cream",
+      "Charcoal Grey",
+      "Cognac Brown",
+      "Polished Gold"
+    ],
+    "item_titles": [
+      "ebossyWomen‘s Winter Double Breasted Wool Coat Elegant Notched Lapel Belted Maxi Long Pea Trench Coat",
+      "BTFBMWomen's Jumpers Fall Oversized Mock Turtle Neck Tops",
+      "Women Wide Leg Trousers High Waisted Tailored Business Pants",
+      "Ladies Chunky Block Heeled Ankle Boots",
+      "Large Tote Bag for Women, Vegan Leather Shoulder Purses",
+      "Philip Jones18k Gold Plated Thick Twisted Hoop Earrings"
+    ]
+  },
+  {
     "batch_id": "batch_20261223_1a62ea",
     "theme_title": "Monochrome Leopard & Curved Denim Edit",
     "season_label": "Transitional Smart Casual Capsule",
