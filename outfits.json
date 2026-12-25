@@ -1,5 +1,42 @@
 [
   {
+    "batch_id": "batch_20261225_b7aecb",
+    "theme_title": "Monochrome Taupe & Off-White Winter Edit",
+    "season_label": "Autumn/Winter Quiet Luxury Capsule",
+    "published_at": "2026-12-25T18:31:38.448748+00:00",
+    "page_href": "batch_20261225_b7aecb.html",
+    "hero_image": "assets/batch_20261225_b7aecb/slide_1_hero.png",
+    "item_count": 7,
+    "price_min": 7.27,
+    "price_max": 60.0,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Taupe Beige",
+      "Taupe Brown",
+      "Off-White / Cream",
+      "Taupe / Brownish Grey",
+      "Tortoiseshell Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "Arach&ClozWomen's Fleece Crop Jacket Faux Fur Warm Winter Coat",
+      "Amazon EssentialsWomen's Slim-Fit Lightweight Long-Sleeve Turtleneck Jumper",
+      "RoskikyWide Leg Jeans for Women Elastic High Waisted Stretchy Denim Jeans",
+      "adidasWomen's VL Court 3.0 Shoes",
+      "Woodland LeathersWomens Medium Vegan Leather Hobo Bucket Tote Bag",
+      "Long KeeperRetro Oval Sunglasses Womens Fashion Small Cat Eye Sunglasses Y2K Narrow 90s Vintage Tortoiseshell Slim Oval Sun Glasses UV400",
+      "Elegance 11 designsTeardrop Earrings Dupes for Women Thick Gold Chunky Hoop Earring Water Drop Earring for Women Hypoallergenic"
+    ]
+  },
+  {
     "batch_id": "batch_20261225_0b9b35",
     "theme_title": "Emerald Statement Ruched Jacket & Zebra Accent Edit",
     "season_label": "Autumn/Winter Contemporary Capsule",
