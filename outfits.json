@@ -1,5 +1,36 @@
 [
   {
+    "batch_id": "batch_20261225_105c38",
+    "theme_title": "Burgundy Knit & Layered Denim Edit",
+    "season_label": "Autumn/Winter Smart Casual Capsule",
+    "published_at": "2026-12-25T08:00:38.370922+00:00",
+    "page_href": "batch_20261225_105c38.html",
+    "hero_image": "assets/batch_20261225_105c38/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 13.99,
+    "price_max": 69.99,
+    "categories": [
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Burgundy",
+      "Dark Indigo",
+      "Dark Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "Amazon EssentialsWomen's Relaxed-Fit Cotton Blend Turtleneck Pullover Jumper",
+      "DokotooWomen's Wide Leg Jeans High Waisted Stretchy Front Seam Denim Pants",
+      "ESSEX GLAMWomens Pointed Toe Kitten Heel Ankle Boots Zip Up",
+      "DONNAINSuede Hobo Bags for Women Slouchy Shoulder Handbag",
+      "Gold Chunky Thick 14K Gold Plated Teardrop Waterdrop Earrings for Women Girls"
+    ]
+  },
+  {
     "batch_id": "batch_20261224_5e722d",
     "theme_title": "Off-White Sherpa & Oatmeal Knit Winter Edit",
     "season_label": "Autumn/Winter Cozy Luxe Capsule",
