@@ -1,5 +1,37 @@
 [
   {
+    "batch_id": "batch_20261226_9038b9",
+    "theme_title": "Espresso & Leopard Athleisure Edit",
+    "season_label": "Autumn/Winter Relaxed Capsule",
+    "published_at": "2026-12-26T13:00:35.730226+00:00",
+    "page_href": "batch_20261226_9038b9.html",
+    "hero_image": "assets/batch_20261226_9038b9/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 9.99,
+    "price_max": 55.0,
+    "categories": [
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses"
+    ],
+    "colorways": [
+      "Espresso Brown",
+      "Leopard Print / Brown",
+      "Cream / Espresso",
+      "Dark Brown",
+      "Brown / Black"
+    ],
+    "item_titles": [
+      "BTFBMCrew Neck Jumpers for Women UK Ladies Tops Fall Outfits",
+      "Womens Wide Leg Joggers UK, High Waist Side Stripe Tracksuit Bottoms",
+      "adidasBarreda Shoes",
+      "Crescent Bag Women Crossbody, Nylon Crescent Bag for Women, Half Moon Womens Crossbody Bags with Adjustable Strap, Solid Color Dumpling Bags Portable Crescent Purse for Daily Use",
+      "Long KeeperRetro Polarised Pilot Sunglasses for Women Men 70s Oversized"
+    ]
+  },
+  {
     "batch_id": "batch_20261226_3fca2a",
     "theme_title": "Elevated Taupe & Denim Layered Edit",
     "season_label": "Autumn/Winter Quiet Luxury Capsule",
