@@ -1,5 +1,37 @@
 [
   {
+    "batch_id": "batch_20261226_b3b186",
+    "theme_title": "Après-Ski Cream & Espresso Edit",
+    "season_label": "Autumn/Winter Alpine Capsule",
+    "published_at": "2026-12-26T18:30:29.135568+00:00",
+    "page_href": "batch_20261226_b3b186.html",
+    "hero_image": "assets/batch_20261226_b3b186/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 12.49,
+    "price_max": 29.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Sunglasses"
+    ],
+    "colorways": [
+      "Cream",
+      "Espresso Brown & Cream",
+      "Dark Brown",
+      "Beige & Cream",
+      "Black & Brown"
+    ],
+    "item_titles": [
+      "Yuson GirlWinter Jacket for Women UK Lightweight Hooded Puffer Coat Short",
+      "Amazon EssentialsWomen's Fair Isle Christmas Crewneck Pattern Jumper",
+      "ACTINPUTThermal Leggings Women High Waisted Thick Fleece Lined Leggings Long Winter Warm Stretchy Leggings Tights",
+      "DREAM PAIRSWomen’s Lace Up Ankle Snow Boots",
+      "grinderPUNCHSquare Aviator Sunglasses for Women Polarized UV400 Gradient"
+    ]
+  },
+  {
     "batch_id": "batch_20261226_9038b9",
     "theme_title": "Espresso & Leopard Athleisure Edit",
     "season_label": "Autumn/Winter Relaxed Capsule",
