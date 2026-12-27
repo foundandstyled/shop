@@ -1,5 +1,37 @@
 [
   {
+    "batch_id": "batch_20261227_ef15aa",
+    "theme_title": "Mocha & Espresso Minimalist Capsule",
+    "season_label": "Autumn/Winter Quiet Luxury Edit",
+    "published_at": "2026-12-27T08:00:59.164950+00:00",
+    "page_href": "batch_20261227_ef15aa.html",
+    "hero_image": "assets/batch_20261227_ef15aa/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 17.996,
+    "price_max": 77.96,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag"
+    ],
+    "colorways": [
+      "Mocha Brown",
+      "Chocolate Brown",
+      "Jet Black",
+      "Espresso Brown",
+      "Chestnut Brown"
+    ],
+    "item_titles": [
+      "IDEALSANXUNWomens Long Trench Coat Wool Double Breasted Autumn Winter Trench Coat",
+      "RapbinWomen Jumpers Knitted Sweater Ruffle Mock Neck Long Sleeve Tops",
+      "SINOPHANTPack of 3 Women's High Waist Opaque Black Leggings for Gym Yoga Sports",
+      "DREAM PAIRSWomen's Knee High Riding Buckle Boots",
+      "HiTotesSuede Tote Bag - Brown Suede Hobo Shoulder Bag for Women - Fall Slouchy Large Work Tote Handbag"
+    ]
+  },
+  {
     "batch_id": "batch_20261226_b3b186",
     "theme_title": "Après-Ski Cream & Espresso Edit",
     "season_label": "Autumn/Winter Alpine Capsule",
