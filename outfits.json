@@ -1,5 +1,36 @@
 [
   {
+    "batch_id": "batch_20261227_036858",
+    "theme_title": "Chocolate & Cream Athleisure Edit",
+    "season_label": "Autumn/Winter Lounge Capsule",
+    "published_at": "2026-12-27T13:01:42.935765+00:00",
+    "page_href": "batch_20261227_036858.html",
+    "hero_image": "assets/batch_20261227_036858/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 11.99,
+    "price_max": 33.99,
+    "categories": [
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Chocolate Brown / Cream",
+      "Chocolate Brown",
+      "Metallic Silver / Cream",
+      "Gold"
+    ],
+    "item_titles": [
+      "LILLUSORYLong Sleeve Tops Women Crew Neck Y2k T-Shirts",
+      "Sweatpants Casual Thick Fleece Cotton Wide Jogging Pants for Women",
+      "LUCKY STEPWomen's Fashion Retro Sneakers Casual Trendy Walking Shoes Non Slip Comfortable Classic Running Sneaker",
+      "MakukkeHobo Bag for Women Slouchy Crescent Shoulder Purse Everyday Handbag",
+      "SilvoraChunky Huggies Silver/Gold/Black Small Hoop Earrings for Women"
+    ]
+  },
+  {
     "batch_id": "batch_20261227_ef15aa",
     "theme_title": "Mocha & Espresso Minimalist Capsule",
     "season_label": "Autumn/Winter Quiet Luxury Edit",
