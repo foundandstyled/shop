@@ -1,5 +1,37 @@
 [
   {
+    "batch_id": "batch_20261227_f64c3d",
+    "theme_title": "Taupe & Leopard Streetwear Edit",
+    "season_label": "Autumn/Winter Casual Luxe Capsule",
+    "published_at": "2026-12-27T18:30:45.698049+00:00",
+    "page_href": "batch_20261227_f64c3d.html",
+    "hero_image": "assets/batch_20261227_f64c3d/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 13.99,
+    "price_max": 34.9,
+    "categories": [
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses"
+    ],
+    "colorways": [
+      "Taupe Brown",
+      "Leopard Print",
+      "Chocolate Brown",
+      "Cream / Off-White",
+      "Black"
+    ],
+    "item_titles": [
+      "Blu ApparelWomen's Oversized 1/4 Zip Sweatshirt – Relaxed Boxy Fit Ladies Casual Quarter Zip Sweater",
+      "Womens Wide Leg Joggers UK, High Waist Side Stripe Tracksuit Bottoms",
+      "TRULANDWomen’s Casual Moccasin Shoes - Suede Leather Lace Up Flat Wallabees Oxford Shoes",
+      "PahajimTote Bags for Women PU Leather Shoulder Bags Women with Zip Waterproof Bag Simple and Lightweight Ladies Handbags for Work Shopping Bag",
+      "GUVIVIRetro Pilot Sunglasses for Women Men Oversized Lightweight Glasses"
+    ]
+  },
+  {
     "batch_id": "batch_20261227_036858",
     "theme_title": "Chocolate & Cream Athleisure Edit",
     "season_label": "Autumn/Winter Lounge Capsule",
