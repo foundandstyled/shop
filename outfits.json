@@ -1,5 +1,38 @@
 [
   {
+    "batch_id": "batch_20261228_6e7a6e",
+    "theme_title": "Plum Wool & Warm Taupe Tailoring Edit",
+    "season_label": "Winter Capsule",
+    "published_at": "2026-12-28T18:31:22.928033+00:00",
+    "page_href": "batch_20261228_6e7a6e.html",
+    "hero_image": "assets/batch_20261228_6e7a6e/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 13.0,
+    "price_max": 59.61,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Deep Plum",
+      "Warm Taupe",
+      "Taupe",
+      "Polished Gold"
+    ],
+    "item_titles": [
+      "IDEALSANXUNWomen's Wool Coats Autumn Winter Double Breasted Midi Pacoats Trench Coat Caban Jacket",
+      "RapbinWomen Jumpers Knitted Sweater Ruffle Mock Neck Long Sleeve Tops",
+      "G4FreeWide Leg Trousers for Women UK High Waisted Casual Work Trousers",
+      "PerphyWomen's Pointed Toe Cutout Block Heel Ankle Booties",
+      "Woodland LeathersWomens Medium Vegan Leather Hobo Bucket Tote Bag",
+      "Gold Bangle Bracelets for Women Gold Cuff Bangle Gold Tone Bracelet Adjustable Gold Wide Bracelets for Womens Girls Wedding Birthday Party Costume Jewellery Accessories"
+    ]
+  },
+  {
     "batch_id": "batch_20261228_8233c9",
     "theme_title": "Pine Green & Cognac Winter Luxe Edit",
     "season_label": "Winter Capsule",
