@@ -1,5 +1,38 @@
 [
   {
+    "batch_id": "batch_20261228_8233c9",
+    "theme_title": "Pine Green & Cognac Winter Luxe Edit",
+    "season_label": "Winter Capsule",
+    "published_at": "2026-12-28T13:00:48.267105+00:00",
+    "page_href": "batch_20261228_8233c9.html",
+    "hero_image": "assets/batch_20261228_8233c9/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 14.99,
+    "price_max": 91.07,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Pine Green",
+      "Ivory Cream",
+      "Cognac Brown",
+      "Polished Gold & Cognac"
+    ],
+    "item_titles": [
+      "ebossyWomen‘s Winter Double Breasted Wool Coat Elegant Notched Lapel Belted Maxi Long Pea Trench Coat",
+      "NewshowsJumpers for Women UK Turtleneck Ladies Cable Knit Long Sleeve Sweater Ribbed Soft Winter Pullover Tops",
+      "Women Wide Leg Trousers High Waisted Tailored Business Pants",
+      "DREAM PAIRSWomen's Knee High Block Heel Tall Boots",
+      "Womens Handbags Soft Leather Retro Vintage Designer Top-Handle Casual Pocket Ladies Tote Shoulder Bags Brown",
+      "CIVOVintage Small Watches Women: Roman Dial Rectangular Case Elegant Style"
+    ]
+  },
+  {
     "batch_id": "batch_20261228_1824ff",
     "theme_title": "Espresso Puffer & Neutral Tones Edit",
     "season_label": "Autumn/Winter Street Style Capsule",
