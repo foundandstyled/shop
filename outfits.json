@@ -1,5 +1,46 @@
 [
   {
+    "batch_id": "batch_20261229_afbb17",
+    "theme_title": "Taupe Coat & Chocolate Leggings Edit",
+    "season_label": "Autumn/Winter Neutral Capsule",
+    "published_at": "2026-12-29T18:30:42.679931+00:00",
+    "page_href": "batch_20261229_afbb17.html",
+    "hero_image": "assets/batch_20261229_afbb17/slide_1_hero.png",
+    "item_count": 8,
+    "price_min": 8.49,
+    "price_max": 96.16,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses",
+      "Watch",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Taupe Grey",
+      "Oatmeal Beige",
+      "Dark Chocolate Brown",
+      "Grey & Beige",
+      "Dark Brown",
+      "Black",
+      "Gold",
+      "White Pearl / Silver"
+    ],
+    "item_titles": [
+      "ebossyWomen‘s Winter Double Breasted Wool Coat Elegant Notched Lapel Belted Maxi Long Pea Trench Coat",
+      "GeGekokoWomen's Turtleneck Sweaters Long Sleeve Soft Jumper",
+      "SINOPHANTHigh Waisted Leggings for Women Workout Gym Yoga",
+      "LUCKY STEPWomen's Platform Trainers, Retro Casual Shoes",
+      "DONNAINTop Handle Bag for Women Leather Crossbody Work Handbags",
+      "Polarised Sunglasses Mens Womens,Classic Fashion Sun Glasses for Driving Fishing Cycling Running,Anti Glare Ultralight TR90 Square Frame UV400 Protection",
+      "OLEVSWomen Watch Stainless Steel Waterproof Diamond Small Face Quartz Analog Ladies Watches Fashion Gold Dial Women Wrist Watch",
+      "CandyfancyWhite Real Pearl Earrings 925 Sterling Silver 5mm Small 6mm 7mm 8mm10mm Button Freshwater Cultured Pearl Stud Earrings"
+    ]
+  },
+  {
     "batch_id": "batch_20261229_0b85d0",
     "theme_title": "Oxblood & Camel Winter Tailoring Edit",
     "season_label": "Winter Capsule",
