@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261229_48eab8",
+    "theme_title": "Dusk Rose & Charcoal Winter Tailoring Edit",
+    "season_label": "Winter Capsule",
+    "published_at": "2026-12-29T08:01:28.180168+00:00",
+    "page_href": "batch_20261229_48eab8.html",
+    "hero_image": "assets/batch_20261229_48eab8/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 21.99,
+    "price_max": 80.66,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Charcoal Grey",
+      "Dusk Rose Pink",
+      "Black",
+      "Dusk Rose",
+      "Polished Silver"
+    ],
+    "item_titles": [
+      "IDEALSANXUNWomen's Vintage Double Breasted Wool Long Coat",
+      "Les umesWomen's Turtleneck Jumper, Soft Viscose Blend Long Sleeve Knit Pullover, Relaxed Fit Warm Sweater",
+      "Women Wide Leg Trousers High Waisted Tailored Business Pants",
+      "AachcolWomens Pointed Toe Low Kitten Heel Ankle Boots Short Bootie Zipper Office Dress Basic Classic 1.4 Inches Heels",
+      "Angel KissWomen's Small Hobo Shoulder Bags Vegan Leather Tote Bag with Multiple Pockets and Zip",
+      "ReffeerSterling Silver Chunky Hoop Earrings - Thick Teardrop Hoops"
+    ]
+  },
+  {
     "batch_id": "batch_20261228_6e7a6e",
     "theme_title": "Plum Wool & Warm Taupe Tailoring Edit",
     "season_label": "Winter Capsule",
