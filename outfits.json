@@ -1,5 +1,37 @@
 [
   {
+    "batch_id": "batch_20261229_0b85d0",
+    "theme_title": "Oxblood & Camel Winter Tailoring Edit",
+    "season_label": "Winter Capsule",
+    "published_at": "2026-12-29T13:00:48.923696+00:00",
+    "page_href": "batch_20261229_0b85d0.html",
+    "hero_image": "assets/batch_20261229_0b85d0/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 6.42,
+    "price_max": 102.95,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Oxblood Burgundy",
+      "Camel Tan",
+      "Polished Gold"
+    ],
+    "item_titles": [
+      "ebossyWomen‘s Winter Double Breasted Wool Coat Elegant Notched Lapel Belted Maxi Long Pea Trench Coat",
+      "Amazon EssentialsWomen's Slim-Fit Lightweight Long-Sleeve Turtleneck Jumper",
+      "LILLUSORYWomens Wide Leg Trousers UK Elastic Waisted Stretchy Work Pants",
+      "AJVANIWomens ladies mid block heel pointed toe smart casual chelsea ankle boots size",
+      "Catwalk Collection HandbagsGenuine Leather Work Tote Bag - Adele",
+      "DAI JYChunky Hoop Earrings, 14K Gold Plated Silver Hoop Earrings for women Trendy, Thick Hoop Huggie Earrings Hypoallergenic Dainty Wrinkle Vintage Jewelry"
+    ]
+  },
+  {
     "batch_id": "batch_20261229_48eab8",
     "theme_title": "Dusk Rose & Charcoal Winter Tailoring Edit",
     "season_label": "Winter Capsule",
