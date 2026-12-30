@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261230_92a255",
+    "theme_title": "Charcoal & Soft Lavender Winter Tailoring",
+    "season_label": "Winter Capsule",
+    "published_at": "2026-12-30T13:01:08.655632+00:00",
+    "page_href": "batch_20261230_92a255.html",
+    "hero_image": "assets/batch_20261230_92a255/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 14.0,
+    "price_max": 73.75,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Charcoal Grey",
+      "Soft Lavender",
+      "Off-White",
+      "Black",
+      "Polished Silver"
+    ],
+    "item_titles": [
+      "ebossyWomen‘s Winter Double Breasted Wool Coat Elegant Notched Lapel Belted Maxi Long Pea Trench Coat",
+      "AmberLadies Rib Knit Roll Neck Jumper Sweater Warm, Long Sleeve, Soft Acrylic Turtleneck Knitwear",
+      "Women Wide Leg Trousers High Waisted Tailored Business Pants",
+      "ESSEX GLAMWomens Low Mid Kitten Heel Ankle Boots Ladies Buckle Strap Pointed Toe Booties Shoes",
+      "Handbags for Women, Tote Bag Soft PU Leather Large Capacity Ladies Handbag Womens Top Handle Shoulder Bag For women Black Handbag",
+      "ReffeerSterling Silver Chunky Hoop Earrings - Thick Teardrop Hoops"
+    ]
+  },
+  {
     "batch_id": "batch_20261230_43434e",
     "theme_title": "Espresso Teddy & Neutral Tone Edit",
     "season_label": "Autumn/Winter Quiet Luxury Capsule",
