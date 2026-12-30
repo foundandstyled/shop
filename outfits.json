@@ -1,5 +1,42 @@
 [
   {
+    "batch_id": "batch_20261230_1bde81",
+    "theme_title": "Chocolate Quilted Jacket & Neutral Plaid Edit",
+    "season_label": "Autumn/Winter Casual Luxe Blueprint",
+    "published_at": "2026-12-30T18:30:31.666681+00:00",
+    "page_href": "batch_20261230_1bde81.html",
+    "hero_image": "assets/batch_20261230_1bde81/slide_1_hero.png",
+    "item_count": 7,
+    "price_min": 4.802,
+    "price_max": 60.0,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Chocolate Brown",
+      "Cream",
+      "Mid-Blue Denim",
+      "Taupe / Brown",
+      "Dark Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "PUFFITWomen Puffer Jacket Hood Winter Water Repellent Wind-resistant Ladies Classic Quilted Padded Coat Big Pocket",
+      "Amazon EssentialsWomen's Regular Fit 100% Cotton Crewneck Short Sleeve T-Shirt",
+      "DokotooWomen's Wide Leg Jeans High Waisted Stretchy Front Seam Denim Pants",
+      "adidasWomen's VL Court 3.0 Shoes",
+      "Womens Soft PU Leather Handbags Large Capacity Retro Vintage Top-Handle Casual Tote Shoulder Bags, Tote Bag Handbags for Women",
+      "Retro 70s Sunglasses Womens Mens - Pilot Square Tinted Lens Oversized Vintage Ladies Sun Glasses Trendy Shades for UV400 Protection",
+      "SilvoraChunky Huggies Silver/Gold/Black Small Hoop Earrings for Women"
+    ]
+  },
+  {
     "batch_id": "batch_20261230_92a255",
     "theme_title": "Charcoal & Soft Lavender Winter Tailoring",
     "season_label": "Winter Capsule",
