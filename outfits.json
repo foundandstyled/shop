@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261231_02a39f",
+    "theme_title": "Rich Chestnut & Dusty Blue Edit",
+    "season_label": "Winter Capsule",
+    "published_at": "2026-12-31T18:31:21.615683+00:00",
+    "page_href": "batch_20261231_02a39f.html",
+    "hero_image": "assets/batch_20261231_02a39f/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 9.0,
+    "price_max": 101.07,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Chestnut Brown",
+      "Dusty Blue",
+      "Ecru Cream",
+      "Dark Chocolate Brown",
+      "Polished Gold"
+    ],
+    "item_titles": [
+      "ebossyWomen‘s Winter Double Breasted Wool Coat Elegant Notched Lapel Belted Maxi Long Pea Trench Coat",
+      "Amazon EssentialsWomen's Slim-Fit Lightweight Long-Sleeve Turtleneck Jumper",
+      "GRACE KARINWomen's Wide-Leg Trousers,Business Stretch Trousers, Button High-Waisted Work Trousers with Pockets",
+      "PerphyWomen Faux Leather Pointed Toe Chunky Heel Side Zipper Ankle Boots",
+      "Tote Handbags for Women Retro Soft Leather Hobo Purses Fashion Crossbody Large Shoulder Bags Brown",
+      "Philip Jones18k Gold Plated Thick Twisted Hoop Earrings"
+    ]
+  },
+  {
     "batch_id": "batch_20261231_049e73",
     "theme_title": "Oatmeal Ribbed Knit & Lug Boot Edit",
     "season_label": "Autumn/Winter Casual Luxe Capsule",
