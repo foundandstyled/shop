@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20261231_6fb2ed",
+    "theme_title": "Olive Wool & Slate Grey Winter Tailoring",
+    "season_label": "Winter Capsule",
+    "published_at": "2026-12-31T08:01:53.791649+00:00",
+    "page_href": "batch_20261231_6fb2ed.html",
+    "hero_image": "assets/batch_20261231_6fb2ed/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 9.0,
+    "price_max": 91.07,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Olive Green",
+      "Ecru / Cream",
+      "Slate Grey",
+      "Cognac Tan",
+      "Polished Gold"
+    ],
+    "item_titles": [
+      "ebossyWomen‘s Winter Double Breasted Wool Coat Elegant Notched Lapel Belted Maxi Long Pea Trench Coat",
+      "OyamikiJumpers for Women UK Long Sleeve Chunky Casual Cable Knit Sweaters",
+      "Women Wide Leg Trousers High Waisted Tailored Business Pants",
+      "Amazon EssentialsWomen's Knee-High Block-Heeled Boots",
+      "Womens Handbags Soft Leather Retro Vintage Designer Top-Handle Casual Pocket Ladies Tote Shoulder Bags Brown",
+      "Philip Jones18k Gold Plated Thick Twisted Hoop Earrings"
+    ]
+  },
+  {
     "batch_id": "batch_20261230_1bde81",
     "theme_title": "Chocolate Quilted Jacket & Neutral Plaid Edit",
     "season_label": "Autumn/Winter Casual Luxe Blueprint",
