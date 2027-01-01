@@ -1,5 +1,41 @@
 [
   {
+    "batch_id": "batch_20270101_9eb77d",
+    "theme_title": "Off-Duty Neutral Winter Layering",
+    "season_label": "Winter/Spring Casual Capsule",
+    "published_at": "2027-01-01T08:01:49.563980+00:00",
+    "page_href": "batch_20270101_9eb77d.html",
+    "hero_image": "assets/batch_20270101_9eb77d/slide_1_hero.png",
+    "item_count": 7,
+    "price_min": 8.99,
+    "price_max": 75.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Black",
+      "Beige",
+      "White & Grey",
+      "Taupe",
+      "Gold"
+    ],
+    "item_titles": [
+      "TrespassWomens Gilet Aretha - Lightly Padded with Bubble Stitching, 2 Low Profile Zip Pockets, Hem Adjusters, Inner Storm Flap, Contrast Lining and Front Zip, Detachable Hood with Stud Fastenings",
+      "Blu ApparelWomens 1/4 Zip Fleece Sweater Heavy Weight Hiking Outdoor Camping Warm Jumper for Women Pullover Half Zip Cosy Coat",
+      "SINOPHANTPack of 3 Women's High Waist Opaque Black Leggings for Gym Yoga Sports",
+      "LUCKY STEPWomen's Retro Trainers, Casual Lace-Up Shoes",
+      "DONNAINTote Bag for Women, Suede Hobo Slouch Shoulder Bag",
+      "LJCZKARetro Square Sunglasses for Women Men Fashion Rectangle Chunky Sun Glasses 90s Vintage Square Thick Frame Shades UV400 Protection",
+      "Elegance 11 designsChunky Gold/Silver Hoops Earrings for Women Non Tarnish, Thick Gold Plated Circle Open Hoop,Lightweight Hollow Earrings Trendy"
+    ]
+  },
+  {
     "batch_id": "batch_20261231_02a39f",
     "theme_title": "Rich Chestnut & Dusty Blue Edit",
     "season_label": "Winter Capsule",
