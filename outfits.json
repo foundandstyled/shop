@@ -1,5 +1,43 @@
 [
   {
+    "batch_id": "batch_20270101_4154ec",
+    "theme_title": "Minimalist Camel & Light Denim Edit",
+    "season_label": "Spring/Autumn Transition Capsule",
+    "published_at": "2027-01-01T18:33:41.332388+00:00",
+    "page_href": "batch_20270101_4154ec.html",
+    "hero_image": "assets/batch_20270101_4154ec/slide_1_hero.png",
+    "item_count": 7,
+    "price_min": 8.1,
+    "price_max": 27.99,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Sunglasses",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Camel Brown",
+      "White",
+      "Light Wash Denim",
+      "Tan Brown",
+      "Beige / Tan",
+      "Tortoiseshell",
+      "Gold"
+    ],
+    "item_titles": [
+      "Amazon EssentialsWomen's Long-Sleeve Lightweight Crewneck Jumper (Available in Plus Size)",
+      "Amazon EssentialsWomen's Relaxed-Fit Cotton Crewneck T-Shirt",
+      "ONLYWomen's Onljuicy Hw Wide Leg Rea707 DNM Noos Jeans",
+      "DREAM PAIRSWomen's Ballet Mary Jane Flats",
+      "RAINSMOREPU Leather Handbags for Women Top Handle Bag with Detachable Adjustable Shoulder Strap Ladies Handbags Fits 11 Inch Tablet Hand Bag for Work Shopping Daily Use Beige",
+      "ZENOTTICRetro Oval Polarised Sunglasses for Women, Acetate Classic Frame",
+      "ElliEarrings Ladies Creoles Grooves Texture Chunky Gold Coloured"
+    ]
+  },
+  {
     "batch_id": "batch_20270101_68cd43",
     "theme_title": "Powder Blue Teddy & Chocolate Edit",
     "season_label": "Autumn/Winter Casual Capsule",
