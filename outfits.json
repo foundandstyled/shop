@@ -1,5 +1,39 @@
 [
   {
+    "batch_id": "batch_20270101_68cd43",
+    "theme_title": "Powder Blue Teddy & Chocolate Edit",
+    "season_label": "Autumn/Winter Casual Capsule",
+    "published_at": "2027-01-01T13:00:36.074728+00:00",
+    "page_href": "batch_20270101_68cd43.html",
+    "hero_image": "assets/batch_20270101_68cd43/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 8.49,
+    "price_max": 38.6,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Powder Blue",
+      "Cream / Off-White",
+      "Chocolate Brown",
+      "Dark Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "Women's Teddy Fleece Hoodie Soft Fluffy Sherpa Jacket Warm Zip Up Long Sleeve Coat with Pockets for Autumn and Winter",
+      "ZeagooWomen's Long Sleeve Tops Ribbed Scoop Neck T Shirts Button Tee",
+      "SINOPHANTWomens Leggings with Pockets High Waisted",
+      "Jollywalkwellington women boots,wellies women boots, 100% Rubber, Handmade, Waterproof, Fashionable and comfortable",
+      "Women's Nylon Crescent Bag - Hobos Crossbody Shoulder Bag with Adjustable Strap - Solid Color Chest Fanny Pack",
+      "Estella BartlettGold Plated Double Twisted Hoop Earrings"
+    ]
+  },
+  {
     "batch_id": "batch_20270101_9eb77d",
     "theme_title": "Off-Duty Neutral Winter Layering",
     "season_label": "Winter/Spring Casual Capsule",
