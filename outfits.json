@@ -1,5 +1,37 @@
 [
   {
+    "batch_id": "batch_20270102_3e57d2",
+    "theme_title": "Taupe Knitwear & Suede Mule Edit",
+    "season_label": "Autumn/Winter Elevated Loungewear Capsule",
+    "published_at": "2027-01-02T13:00:31.053554+00:00",
+    "page_href": "batch_20270102_3e57d2.html",
+    "hero_image": "assets/batch_20270102_3e57d2/slide_1_hero.png",
+    "item_count": 5,
+    "price_min": 7.64,
+    "price_max": 24.89,
+    "categories": [
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Beige / Cream",
+      "Taupe / Cream",
+      "Taupe",
+      "Taupe Brown",
+      "Gold"
+    ],
+    "item_titles": [
+      "IWOLLENCEWomen's Jumpers Knit Ribbed Hooded Neck",
+      "IWOLLENCEStriped Trousers Women with Pockets",
+      "KIDMIGenuine Suede Winter Clogs for Women, Faux Fur Lined  Cork Footbed",
+      "AucuuCrescent Bag, Nylon Dumpling Bag for Women, Hobos Crossbody Bag with Adjustable Strap, Women's Casual Messenger Bag, Solid Color Chest Bag Shoulder Bag for Daily Use",
+      "Elegance 11 designsTeardrop Earrings Dupes for Women Thick Gold Chunky Hoop Earring Water Drop Earring for Women Hypoallergenic"
+    ]
+  },
+  {
     "batch_id": "batch_20270102_da65e8",
     "theme_title": "Ink Navy & Buttercream Tailored Edit",
     "season_label": "Winter Capsule",
