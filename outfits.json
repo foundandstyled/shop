@@ -1,5 +1,38 @@
 [
   {
+    "batch_id": "batch_20270102_da65e8",
+    "theme_title": "Ink Navy & Buttercream Tailored Edit",
+    "season_label": "Winter Capsule",
+    "published_at": "2027-01-02T08:00:57.892426+00:00",
+    "page_href": "batch_20270102_da65e8.html",
+    "hero_image": "assets/batch_20270102_da65e8/slide_1_hero.png",
+    "item_count": 6,
+    "price_min": 6.25,
+    "price_max": 86.59,
+    "categories": [
+      "Outerwear",
+      "Knitwear & Tops",
+      "Tailoring & Bottoms",
+      "Footwear",
+      "Handbag",
+      "Jewellery"
+    ],
+    "colorways": [
+      "Ink Navy",
+      "Buttercream Cream",
+      "Cognac Brown",
+      "Polished Gold"
+    ],
+    "item_titles": [
+      "IDEALSANXUNWomens Long Trench Coat Wool Double Breasted Autumn Winter Trench Coat",
+      "Amazon EssentialsWomen's Regular-Fit Lightweight Long-Sleeve Mock Neck Jumper",
+      "HAWILANDWomen Ladies High Waisted Flared Wide Leg Office Work Trousers",
+      "ziitopAnkle Boots for Women Waterproof Walking Boots Fashion Chelsea Booties Side Zip Low Heel Shoes Pointed Toe Casual Short Booties",
+      "Womens Handbags Soft Leather Retro Vintage Designer Top-Handle Casual Pocket Ladies Tote Shoulder Bags Brown",
+      "CHEETAHSmall Ladies Watches for Women Analogue Quartz Womens Watch with Vintage Bracelet, Rectangular Case Roman Dial Digital Waterproof Wrist Watch for Women Girls"
+    ]
+  },
+  {
     "batch_id": "batch_20270101_4154ec",
     "theme_title": "Minimalist Camel & Light Denim Edit",
     "season_label": "Spring/Autumn Transition Capsule",
